@@ -1,0 +1,29 @@
+state,setting,records,held,trial,later
+mi,"Full-time work, sex",175022,1402,2858,5628
+mi,"Coverage, race",129834,822,1433,2662
+mi,"Employment, sex",323255,6648,13238,27587
+mi,"Income, race",185590,334,611,1483
+mi,"Income, sex",199463,2189,4664,10663
+mi,"Loans, race",300000,547,1246,2968
+mi,"Loans, sex",300000,1984,4247,9175
+nj,"Full-time work, sex",191598,1397,2711,5486
+nj,"Coverage, race",95121,783,1523,2922
+nj,"Employment, sex",321419,5424,10902,22600
+nj,"Income, race",172823,665,1371,3025
+nj,"Income, sex",214280,4047,8594,18410
+nj,"Loans, race",300000,599,1138,2869
+nj,"Loans, sex",300000,1390,2669,5756
+va,"Full-time work, sex",187572,1354,2646,5482
+va,"Coverage, race",110239,809,1576,3751
+va,"Employment, sex",321423,5905,11669,24544
+va,"Income, race",187527,918,1815,4028
+va,"Income, sex",216134,3528,7418,16118
+va,"Loans, race",300000,773,1573,3461
+va,"Loans, sex",300000,1396,2714,5653
+wa,"Full-time work, sex",171495,1319,2618,5546
+wa,"Coverage, race",90739,222,419,833
+wa,"Employment, sex",303203,5591,11619,24645
+wa,"Income, race",157464,158,345,797
+wa,"Income, sex",197713,2756,6294,14570
+wa,"Loans, race",300000,143,294,646
+wa,"Loans, sex",295808,1101,2161,4316

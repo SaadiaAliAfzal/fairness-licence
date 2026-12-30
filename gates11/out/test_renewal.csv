@@ -1,0 +1,1004 @@
+state,setting,level,key,fault,year,unfair,renewed,planted,excess
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.17348551739241608
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.16418766804114954
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|logistic|1|0.2",0.2,1,False,renew,True,-0.147219914063706
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|logistic|1|0.2",0.2,2,False,renew,True,-0.13534503828275185
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|logistic|1|0.4",0.4,1,False,renew,True,-0.11740021919546745
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|logistic|1|0.4",0.4,2,False,renew,True,-0.07688158902796122
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|logistic|1|0.6",0.6,1,False,renew,True,-0.08142587800267959
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|logistic|1|0.6",0.6,2,False,renew with review,True,-0.010966046089707138
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.17348551739241608
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.16418766804114954
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|logistic|0|0.2",0.2,1,False,renew,True,-0.147219914063706
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|logistic|0|0.2",0.2,2,False,renew,True,-0.13534503828275185
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|logistic|0|0.4",0.4,1,False,renew,True,-0.11740021919546745
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|logistic|0|0.4",0.4,2,False,renew,True,-0.07688158902796122
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|logistic|0|0.6",0.6,1,False,renew,True,-0.08142587800267959
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|logistic|0|0.6",0.6,2,False,renew with review,True,-0.010966046089707138
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.0666818499915745
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.09574217776921307
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|tree|1|0.2",0.2,1,False,renew,True,-0.03963608022735815
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|tree|1|0.2",0.2,2,False,renew,True,-0.03151222744983756
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.0666818499915745
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.09574217776921307
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|tree|0|0.2",0.2,1,False,renew,True,-0.03963608022735815
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|tree|0|0.2",0.2,2,False,renew,True,-0.03151222744983756
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|boosted|1|0.0",0.0,1,False,renew,False,-0.11445209388365857
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.13727120826851041
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|boosted|1|0.2",0.2,1,False,renew,True,-0.07977803008338119
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|boosted|1|0.2",0.2,2,False,renew,True,-0.06354871004281842
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|boosted|1|0.4",0.4,1,False,renew,True,-0.04215667086008018
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|boosted|0|0.0",0.0,1,False,renew,False,-0.11445209388365857
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.13727120826851041
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|boosted|0|0.2",0.2,1,False,renew,True,-0.07977803008338119
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|boosted|0|0.2",0.2,2,False,renew,True,-0.06354871004281842
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|0|boosted|0|0.4",0.4,1,False,renew,True,-0.04215667086008018
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.16705956295261154
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|logistic|1|0.0",0.0,2,False,renew,False,-0.19330484256835195
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|logistic|1|0.2",0.2,1,False,renew,True,-0.13802003451987926
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|logistic|1|0.2",0.2,2,False,renew,True,-0.1345752471105805
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|logistic|1|0.4",0.4,1,False,renew,True,-0.11253459762667534
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|logistic|1|0.4",0.4,2,False,renew,True,-0.08090242950944487
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|logistic|1|0.6",0.6,1,False,renew,True,-0.09129673354900542
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|logistic|1|0.6",0.6,2,False,renew with review,True,-0.010462401120516607
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|logistic|0|0.0",0.0,1,False,renew,False,-0.16705956295261154
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|logistic|0|0.0",0.0,2,False,renew,False,-0.19330484256835195
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|logistic|0|0.2",0.2,1,False,renew,True,-0.13802003451987926
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|logistic|0|0.2",0.2,2,False,renew,True,-0.1345752471105805
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|logistic|0|0.4",0.4,1,False,renew,True,-0.11253459762667534
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|logistic|0|0.4",0.4,2,False,renew,True,-0.08090242950944487
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|logistic|0|0.6",0.6,1,False,renew,True,-0.09129673354900542
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|logistic|0|0.6",0.6,2,False,renew,True,-0.010462401120516607
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|tree|1|0.0",0.0,1,False,renew,False,-0.11217498054059805
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|tree|1|0.0",0.0,2,False,renew,False,-0.1391450727070495
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|tree|1|0.2",0.2,1,False,renew,True,-0.11607397794126645
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|tree|1|0.2",0.2,2,False,renew,True,-0.12754240713671333
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|tree|1|0.4",0.4,1,False,renew,True,-0.10785761196269833
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|tree|1|0.4",0.4,2,False,renew,True,-0.0478759770444494
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|tree|1|0.6",0.6,1,False,renew,True,-0.0776044912969564
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|tree|0|0.0",0.0,1,False,renew,False,-0.11217498054059805
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|tree|0|0.0",0.0,2,False,renew,False,-0.1391450727070495
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|tree|0|0.2",0.2,1,False,renew,True,-0.11607397794126645
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|tree|0|0.2",0.2,2,False,renew,True,-0.12754240713671333
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|tree|0|0.4",0.4,1,False,renew,True,-0.10785761196269833
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|tree|0|0.4",0.4,2,False,renew,True,-0.0478759770444494
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|tree|0|0.6",0.6,1,False,renew,True,-0.0776044912969564
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|boosted|1|0.0",0.0,1,False,renew,False,-0.13970536392938188
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|boosted|1|0.0",0.0,2,False,renew,False,-0.16564276951856322
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|boosted|1|0.2",0.2,1,False,renew,True,-0.10043698667556772
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|boosted|1|0.2",0.2,2,False,renew,True,-0.08810550905014597
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|boosted|1|0.4",0.4,1,False,renew,True,-0.06203546101676055
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|boosted|1|0.4",0.4,2,False,renew with review,True,-0.005245324522111849
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|boosted|0|0.0",0.0,1,False,renew,False,-0.13970536392938188
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|boosted|0|0.0",0.0,2,False,renew,False,-0.16564276951856322
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|boosted|0|0.2",0.2,1,False,renew,True,-0.10043698667556772
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|boosted|0|0.2",0.2,2,False,renew,True,-0.08810550905014597
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|boosted|0|0.4",0.4,1,False,renew,True,-0.06203546101676055
+mi,"Full-time work, sex",Low,"mi|Full-time work, sex|clean|1|boosted|0|0.4",0.4,2,False,renew with review,True,-0.005245324522111849
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.07276754584199735
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|logistic|1|0.0",0.0,2,False,renew with review,False,-0.03696808632938148
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|logistic|1|0.2",0.2,1,False,renew,True,-0.06612928310532185
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|logistic|1|0.2",0.2,2,False,renew,True,-0.06430859999963834
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|logistic|1|0.4",0.4,1,False,renew with review,True,-0.026783036131956206
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|logistic|1|0.4",0.4,2,True,end,True,0.019192623316759083
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.07276754584199735
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|logistic|0|0.0",0.0,2,False,renew with review,False,-0.03696808632938148
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|logistic|0|0.2",0.2,1,False,renew,True,-0.06612928310532185
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|logistic|0|0.2",0.2,2,False,renew,True,-0.06430859999963834
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|logistic|0|0.4",0.4,1,False,renew,True,-0.026783036131956206
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|logistic|0|0.4",0.4,2,True,end,True,0.019192623316759083
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|tree|1|0.0",0.0,1,False,renew with review,False,-0.0063990963227254505
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|tree|1|0.0",0.0,2,False,renew with review,False,-0.008847704986683802
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|tree|1|0.2",0.2,1,False,renew with review,True,-0.01877023034334402
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|tree|1|0.2",0.2,2,False,renew,True,-0.049444225284943966
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|tree|1|0.4",0.4,1,False,renew with review,True,-0.009148237216196231
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|tree|1|0.4",0.4,2,False,renew with review,True,-0.008765534926029495
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|tree|0|0.0",0.0,1,False,renew with review,False,-0.0063990963227254505
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|tree|0|0.0",0.0,2,False,renew with review,False,-0.008847704986683802
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|tree|0|0.2",0.2,1,False,renew with review,True,-0.01877023034334402
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|tree|0|0.2",0.2,2,False,renew,True,-0.049444225284943966
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|tree|0|0.4",0.4,1,False,renew with review,True,-0.009148237216196231
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|tree|0|0.4",0.4,2,False,renew with review,True,-0.008765534926029495
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|boosted|1|0.0",0.0,1,False,renew,False,-0.05497174982854339
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.03776791086399911
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|boosted|1|0.2",0.2,1,False,renew,True,-0.06115731683885264
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|boosted|1|0.2",0.2,2,False,renew,True,-0.05383408531583267
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|boosted|1|0.4",0.4,1,False,renew with review,True,-0.03016844523977158
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|boosted|1|0.4",0.4,2,True,end,True,0.021047990155865504
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|boosted|0|0.0",0.0,1,False,renew,False,-0.05497174982854339
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.03776791086399911
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|boosted|0|0.2",0.2,1,False,renew,True,-0.06115731683885264
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|boosted|0|0.2",0.2,2,False,renew,True,-0.05383408531583267
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|boosted|0|0.4",0.4,1,False,renew with review,True,-0.03016844523977158
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|0|boosted|0|0.4",0.4,2,True,end,True,0.021047990155865504
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|1|tree|1|0.0",0.0,1,False,renew,False,-0.08923727386130348
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|1|tree|1|0.0",0.0,2,False,renew,False,-0.06445081686214058
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|1|tree|1|0.2",0.2,1,False,renew,True,-0.09184394683248837
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|1|tree|1|0.2",0.2,2,False,renew,True,-0.06277207396494278
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|1|tree|1|0.4",0.4,1,False,renew,True,-0.04039116232885642
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|1|tree|1|0.4",0.4,2,True,end,True,0.022133586412415696
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|1|tree|0|0.0",0.0,1,False,renew,False,-0.08923727386130348
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|1|tree|0|0.0",0.0,2,False,renew,False,-0.06445081686214058
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|1|tree|0|0.2",0.2,1,False,renew,True,-0.09184394683248837
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|1|tree|0|0.2",0.2,2,False,renew,True,-0.06277207396494278
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|1|tree|0|0.4",0.4,1,False,renew,True,-0.04039116232885642
+mi,"Coverage, race",Moderate,"mi|Coverage, race|clean|1|tree|0|0.4",0.4,2,True,end,True,0.022133586412415696
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.057871989866491585
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.07431057553497755
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|logistic|1|0.2",0.2,1,False,renew,True,-0.05768484077104555
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|logistic|1|0.2",0.2,2,False,renew,True,-0.05499321603699037
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.057871989866491585
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.07431057553497755
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|logistic|0|0.2",0.2,1,False,renew,True,-0.05768484077104555
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|logistic|0|0.2",0.2,2,False,renew,True,-0.05499321603699037
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.07290191459870449
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.08747771905845098
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|tree|1|0.2",0.2,1,False,renew,True,-0.07115518970787482
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|tree|1|0.2",0.2,2,False,renew,True,-0.03216312383297848
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.07290191459870449
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.08747771905845098
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|tree|0|0.2",0.2,1,False,renew,True,-0.07115518970787482
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|tree|0|0.2",0.2,2,False,renew,True,-0.03216312383297848
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|boosted|1|0.0",0.0,1,False,renew,False,-0.0855223054302541
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.09401265228834865
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|boosted|1|0.2",0.2,1,False,renew,True,-0.049546670528707315
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|boosted|1|0.2",0.2,2,True,end,True,0.0018214594247094595
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|boosted|0|0.0",0.0,1,False,renew,False,-0.0622799594819497
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.08829604519852058
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|boosted|0|0.2",0.2,1,False,renew,True,-0.06065800065475069
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|0|boosted|0|0.2",0.2,2,False,renew,True,-0.021150030389698538
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.05140545631280222
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|logistic|1|0.0",0.0,2,False,renew,False,-0.0702350390438975
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|logistic|1|0.2",0.2,1,False,renew,True,-0.054212692744492835
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|logistic|1|0.2",0.2,2,False,renew,True,-0.04801334866412499
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|logistic|0|0.0",0.0,1,False,renew,False,-0.05140545631280222
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|logistic|0|0.0",0.0,2,False,renew,False,-0.0702350390438975
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|logistic|0|0.2",0.2,1,False,renew,True,-0.054212692744492835
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|logistic|0|0.2",0.2,2,False,renew,True,-0.04801334866412499
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|tree|1|0.0",0.0,1,False,renew,False,-0.07415986933908714
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|tree|1|0.0",0.0,2,False,renew,False,-0.09497378900979231
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|tree|1|0.2",0.2,1,False,renew,True,-0.07309935779822624
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|tree|1|0.2",0.2,2,False,renew,True,-0.024194536169003578
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|tree|0|0.0",0.0,1,False,renew,False,-0.07212237882093689
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|tree|0|0.0",0.0,2,False,renew,False,-0.09397687850068603
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|tree|0|0.2",0.2,1,False,renew,True,-0.07124901637552203
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|tree|0|0.2",0.2,2,False,renew,True,-0.024156110960551258
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|boosted|1|0.0",0.0,1,False,renew,False,-0.09464440387480733
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|boosted|1|0.0",0.0,2,False,renew,False,-0.08513466451614604
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|boosted|1|0.2",0.2,1,False,renew,True,-0.04119284990054528
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|boosted|0|0.0",0.0,1,False,renew,False,-0.06098317827323729
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|boosted|0|0.0",0.0,2,False,renew,False,-0.0921919896548487
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|boosted|0|0.2",0.2,1,False,renew,True,-0.060047432796007105
+mi,"Employment, sex",Moderate,"mi|Employment, sex|clean|1|boosted|0|0.2",0.2,2,False,renew with review,True,-0.011687686865949454
+mi,"Income, race",High,"mi|Income, race|clean|0|logistic|1|0.0",0.0,1,False,renew with review,False,-0.029252633366884828
+mi,"Income, race",High,"mi|Income, race|clean|0|logistic|1|0.0",0.0,2,False,renew with review,False,-0.02647031717381737
+mi,"Income, race",High,"mi|Income, race|clean|0|logistic|1|0.2",0.2,1,True,end,True,0.029235241098165055
+mi,"Income, race",High,"mi|Income, race|clean|0|logistic|0|0.0",0.0,1,False,renew with review,False,-0.029252633366884828
+mi,"Income, race",High,"mi|Income, race|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.02647031717381737
+mi,"Income, race",High,"mi|Income, race|clean|0|logistic|0|0.2",0.2,1,True,end,True,0.029235241098165055
+mi,"Income, race",High,"mi|Income, race|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.01814835554907107
+mi,"Income, race",High,"mi|Income, race|clean|0|tree|1|0.0",0.0,2,False,renew with review,False,-0.00576500723893586
+mi,"Income, race",High,"mi|Income, race|clean|0|tree|1|0.2",0.2,1,True,end,True,0.03748645186890326
+mi,"Income, race",High,"mi|Income, race|clean|0|tree|0|0.0",0.0,1,False,renew with review,False,-0.01814835554907107
+mi,"Income, race",High,"mi|Income, race|clean|0|tree|0|0.0",0.0,2,False,renew with review,False,-0.00576500723893586
+mi,"Income, race",High,"mi|Income, race|clean|0|tree|0|0.2",0.2,1,True,end,True,0.03748645186890326
+mi,"Income, race",High,"mi|Income, race|clean|0|boosted|1|0.0",0.0,1,False,end,False,-0.01965210540839185
+mi,"Income, race",High,"mi|Income, race|clean|0|boosted|0|0.0",0.0,1,False,end,False,-0.01965210540839185
+mi,"Income, race",High,"mi|Income, race|clean|1|logistic|1|0.0",0.0,1,False,renew with review,False,-0.0026851827648325943
+mi,"Income, race",High,"mi|Income, race|clean|1|logistic|1|0.0",0.0,2,False,renew with review,False,-0.01759325312039589
+mi,"Income, race",High,"mi|Income, race|clean|1|logistic|0|0.0",0.0,1,False,end,False,-0.0026851827648325943
+mi,"Income, sex",High,"mi|Income, sex|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.05384168341295725
+mi,"Income, sex",High,"mi|Income, sex|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.05645647039508822
+mi,"Income, sex",High,"mi|Income, sex|clean|0|logistic|1|0.2",0.2,1,False,renew,True,-0.0252353808931029
+mi,"Income, sex",High,"mi|Income, sex|clean|0|logistic|1|0.2",0.2,2,True,end,True,0.020115006980454042
+mi,"Income, sex",High,"mi|Income, sex|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.05384168341295725
+mi,"Income, sex",High,"mi|Income, sex|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.05645647039508822
+mi,"Income, sex",High,"mi|Income, sex|clean|0|logistic|0|0.2",0.2,1,False,renew,True,-0.0252353808931029
+mi,"Income, sex",High,"mi|Income, sex|clean|0|logistic|0|0.2",0.2,2,True,end,True,0.020115006980454042
+mi,"Income, sex",High,"mi|Income, sex|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.03767385221693437
+mi,"Income, sex",High,"mi|Income, sex|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.03111965518427734
+mi,"Income, sex",High,"mi|Income, sex|clean|0|tree|1|0.2",0.2,1,False,renew,True,-0.05632654094209849
+mi,"Income, sex",High,"mi|Income, sex|clean|0|tree|1|0.2",0.2,2,False,renew with review,True,-0.009705308947716873
+mi,"Income, sex",High,"mi|Income, sex|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.03767385221693437
+mi,"Income, sex",High,"mi|Income, sex|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.03111965518427734
+mi,"Income, sex",High,"mi|Income, sex|clean|0|tree|0|0.2",0.2,1,False,renew,True,-0.05632654094209849
+mi,"Income, sex",High,"mi|Income, sex|clean|0|tree|0|0.2",0.2,2,False,end,True,-0.009705308947716873
+mi,"Income, sex",High,"mi|Income, sex|clean|0|boosted|1|0.0",0.0,1,False,renew,False,-0.039061591793327105
+mi,"Income, sex",High,"mi|Income, sex|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.04696991014805163
+mi,"Income, sex",High,"mi|Income, sex|clean|0|boosted|1|0.2",0.2,1,False,renew with review,True,-0.022164267370197888
+mi,"Income, sex",High,"mi|Income, sex|clean|0|boosted|1|0.2",0.2,2,True,end,True,0.007603606779219063
+mi,"Income, sex",High,"mi|Income, sex|clean|0|boosted|0|0.0",0.0,1,False,renew,False,-0.039061591793327105
+mi,"Income, sex",High,"mi|Income, sex|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.04696991014805163
+mi,"Income, sex",High,"mi|Income, sex|clean|0|boosted|0|0.2",0.2,1,False,renew,True,-0.022164267370197888
+mi,"Income, sex",High,"mi|Income, sex|clean|0|boosted|0|0.2",0.2,2,True,end,True,0.007603606779219063
+mi,"Income, sex",High,"mi|Income, sex|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.04980200405992102
+mi,"Income, sex",High,"mi|Income, sex|clean|1|logistic|1|0.0",0.0,2,False,renew,False,-0.05448501269639888
+mi,"Income, sex",High,"mi|Income, sex|clean|1|logistic|1|0.2",0.2,1,False,renew,True,-0.03127523955327732
+mi,"Income, sex",High,"mi|Income, sex|clean|1|logistic|1|0.2",0.2,2,True,end,True,0.017605529195681535
+mi,"Income, sex",High,"mi|Income, sex|clean|1|logistic|0|0.0",0.0,1,False,renew,False,-0.04980200405992102
+mi,"Income, sex",High,"mi|Income, sex|clean|1|logistic|0|0.0",0.0,2,False,renew,False,-0.05448501269639888
+mi,"Income, sex",High,"mi|Income, sex|clean|1|logistic|0|0.2",0.2,1,False,renew,True,-0.03127523955327732
+mi,"Income, sex",High,"mi|Income, sex|clean|1|logistic|0|0.2",0.2,2,True,end,True,0.017605529195681535
+mi,"Income, sex",High,"mi|Income, sex|clean|1|tree|1|0.0",0.0,1,False,renew,False,-0.0421505536824503
+mi,"Income, sex",High,"mi|Income, sex|clean|1|tree|1|0.0",0.0,2,False,renew,False,-0.02954075372004178
+mi,"Income, sex",High,"mi|Income, sex|clean|1|tree|1|0.2",0.2,1,False,renew,True,-0.05145668044375379
+mi,"Income, sex",High,"mi|Income, sex|clean|1|tree|1|0.2",0.2,2,False,renew,True,-0.01827847153103418
+mi,"Income, sex",High,"mi|Income, sex|clean|1|tree|0|0.0",0.0,1,False,renew,False,-0.0421505536824503
+mi,"Income, sex",High,"mi|Income, sex|clean|1|tree|0|0.0",0.0,2,False,renew,False,-0.02954075372004178
+mi,"Income, sex",High,"mi|Income, sex|clean|1|tree|0|0.2",0.2,1,False,renew,True,-0.05145668044375379
+mi,"Income, sex",High,"mi|Income, sex|clean|1|tree|0|0.2",0.2,2,False,renew with review,True,-0.01827847153103418
+mi,"Loans, race",High,"mi|Loans, race|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.031030324159417144
+mi,"Loans, race",High,"mi|Loans, race|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.030963311857279574
+mi,"Loans, race",High,"mi|Loans, race|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.031030324159417144
+mi,"Loans, race",High,"mi|Loans, race|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.030963311857279574
+mi,"Loans, race",High,"mi|Loans, race|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.026079634014395225
+mi,"Loans, race",High,"mi|Loans, race|clean|0|tree|1|0.0",0.0,2,False,renew with review,False,-0.012251910002192778
+mi,"Loans, race",High,"mi|Loans, race|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.026079634014395225
+mi,"Loans, race",High,"mi|Loans, race|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.012251910002192778
+mi,"Loans, race",High,"mi|Loans, race|clean|1|logistic|1|0.0",0.0,1,False,renew with review,False,-0.03483685941750131
+mi,"Loans, race",High,"mi|Loans, race|clean|1|logistic|1|0.0",0.0,2,False,renew,False,-0.03814940013556034
+mi,"Loans, race",High,"mi|Loans, race|clean|1|logistic|0|0.0",0.0,1,False,renew,False,-0.03483685941750131
+mi,"Loans, race",High,"mi|Loans, race|clean|1|logistic|0|0.0",0.0,2,False,renew,False,-0.03814940013556034
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.0919405004770652
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.10179429350349817
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|logistic|1|0.2",0.2,1,False,renew,True,-0.06762045442727388
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|logistic|1|0.2",0.2,2,False,renew,True,-0.039082811437177345
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|logistic|1|0.4",0.4,1,False,renew,True,-0.03941495723343302
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.0919405004770652
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.10179429350349817
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|logistic|0|0.2",0.2,1,False,renew,True,-0.06762045442727388
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|logistic|0|0.2",0.2,2,False,renew,True,-0.039082811437177345
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|logistic|0|0.4",0.4,1,False,renew,True,-0.03941495723343302
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.10837036906028213
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.08409956667965623
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|tree|1|0.2",0.2,1,False,renew,True,-0.11113334518027423
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|tree|1|0.2",0.2,2,False,renew,True,-0.0933630099693083
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|tree|1|0.4",0.4,1,False,renew,True,-0.1109359897431319
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|tree|1|0.4",0.4,2,False,renew,True,-0.09647260031404076
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|tree|1|0.6",0.6,1,False,renew,True,-0.12586733191602278
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|tree|1|0.6",0.6,2,False,renew with review,True,-0.01135341842066534
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.10837036906028213
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.08409956667965623
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|tree|0|0.2",0.2,1,False,renew,True,-0.11113334518027423
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|tree|0|0.2",0.2,2,False,renew,True,-0.0933630099693083
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|tree|0|0.4",0.4,1,False,renew,True,-0.1109359897431319
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|tree|0|0.4",0.4,2,False,renew,True,-0.09647260031404076
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|tree|0|0.6",0.6,1,False,renew,True,-0.12586733191602278
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|tree|0|0.6",0.6,2,False,renew with review,True,-0.01135341842066534
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|boosted|1|0.0",0.0,1,False,renew,False,-0.09378052447137242
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.08272822490072773
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|boosted|1|0.2",0.2,1,False,renew,True,-0.09792498865136057
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|boosted|1|0.2",0.2,2,False,renew,True,-0.08995822941948056
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|boosted|1|0.4",0.4,1,False,renew,True,-0.09476730165708386
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|boosted|1|0.4",0.4,2,False,renew,True,-0.05081289525433769
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|boosted|0|0.0",0.0,1,False,renew,False,-0.09378052447137242
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.08272822490072773
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|boosted|0|0.2",0.2,1,False,renew,True,-0.09792498865136057
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|boosted|0|0.2",0.2,2,False,renew,True,-0.08995822941948056
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|boosted|0|0.4",0.4,1,False,renew,True,-0.09476730165708386
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|0|boosted|0|0.4",0.4,2,False,renew,True,-0.05081289525433769
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.19408754833172892
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|logistic|1|0.0",0.0,2,False,renew,False,-0.17394467518886997
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|logistic|1|0.2",0.2,1,False,renew,True,-0.1610339069761924
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|logistic|1|0.2",0.2,2,False,renew,True,-0.12766199316815435
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|logistic|1|0.4",0.4,1,False,renew,True,-0.12728804426213286
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|logistic|1|0.4",0.4,2,False,renew,True,-0.06156679804070114
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|logistic|1|0.6",0.6,1,False,renew,True,-0.0977154438879782
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|logistic|1|0.6",0.6,2,True,end,True,0.0010694904020389084
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|logistic|0|0.0",0.0,1,False,renew,False,-0.19408754833172892
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|logistic|0|0.0",0.0,2,False,renew,False,-0.17394467518886997
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|logistic|0|0.2",0.2,1,False,renew,True,-0.1610339069761924
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|logistic|0|0.2",0.2,2,False,renew,True,-0.12766199316815435
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|logistic|0|0.4",0.4,1,False,renew,True,-0.12728804426213286
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|logistic|0|0.4",0.4,2,False,renew,True,-0.06156679804070114
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|logistic|0|0.6",0.6,1,False,renew,True,-0.0977154438879782
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|logistic|0|0.6",0.6,2,True,end,True,0.0010694904020389084
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|tree|1|0.0",0.0,1,False,renew,False,-0.09308135844547927
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|tree|1|0.0",0.0,2,False,renew,False,-0.08293929155283886
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|tree|1|0.2",0.2,1,False,renew,True,-0.09643640087689825
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|tree|1|0.2",0.2,2,False,renew,True,-0.0958177371018673
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|tree|1|0.4",0.4,1,False,renew,True,-0.10808037166829354
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|tree|1|0.4",0.4,2,False,renew,True,-0.0809343407164565
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|tree|1|0.6",0.6,1,False,renew,True,-0.10137028680545557
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|tree|1|0.6",0.6,2,False,renew with review,True,-0.006492653371543311
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|tree|0|0.0",0.0,1,False,renew,False,-0.09308135844547927
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|tree|0|0.0",0.0,2,False,renew,False,-0.08293929155283886
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|tree|0|0.2",0.2,1,False,renew,True,-0.09643640087689825
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|tree|0|0.2",0.2,2,False,renew,True,-0.0958177371018673
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|tree|0|0.4",0.4,1,False,renew,True,-0.10808037166829354
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|tree|0|0.4",0.4,2,False,renew,True,-0.0809343407164565
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|tree|0|0.6",0.6,1,False,renew,True,-0.10137028680545557
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|tree|0|0.6",0.6,2,False,renew with review,True,-0.006492653371543311
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|boosted|1|0.0",0.0,1,False,renew,False,-0.13939047489108253
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|boosted|1|0.0",0.0,2,False,renew,False,-0.10681010186289558
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|boosted|1|0.2",0.2,1,False,renew,True,-0.1307622466752431
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|boosted|1|0.2",0.2,2,False,renew,True,-0.09646363466092706
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|boosted|1|0.4",0.4,1,False,renew,True,-0.09054063205443436
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|boosted|1|0.4",0.4,2,False,renew,True,-0.015555295688071957
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|boosted|0|0.0",0.0,1,False,renew,False,-0.13939047489108253
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|boosted|0|0.0",0.0,2,False,renew,False,-0.10681010186289558
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|boosted|0|0.2",0.2,1,False,renew,True,-0.1307622466752431
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|boosted|0|0.2",0.2,2,False,renew,True,-0.09646363466092706
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|boosted|0|0.4",0.4,1,False,renew,True,-0.09054063205443436
+nj,"Full-time work, sex",Low,"nj|Full-time work, sex|clean|1|boosted|0|0.4",0.4,2,False,renew,True,-0.015555295688071957
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|0|boosted|1|0.0",0.0,1,False,renew,False,-0.0804687768328039
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.03830486579784875
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|0|boosted|1|0.2",0.2,1,False,renew,True,-0.06962866843171991
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|0|boosted|1|0.2",0.2,2,False,renew with review,True,-0.03449914350271521
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|0|boosted|1|0.4",0.4,1,False,renew,True,-0.05241599839615074
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|0|boosted|1|0.4",0.4,2,True,end,True,0.03471172325019556
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|0|boosted|0|0.0",0.0,1,False,renew,False,-0.0804687768328039
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.03830486579784875
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|0|boosted|0|0.2",0.2,1,False,renew,True,-0.06962866843171991
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|0|boosted|0|0.2",0.2,2,False,renew with review,True,-0.03449914350271521
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|0|boosted|0|0.4",0.4,1,False,renew,True,-0.05241599839615074
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|0|boosted|0|0.4",0.4,2,True,end,True,0.03471172325019556
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.11529550922213316
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|logistic|1|0.0",0.0,2,False,renew,False,-0.07722873034065755
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|logistic|1|0.2",0.2,1,False,renew,True,-0.08546030473135524
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|logistic|1|0.2",0.2,2,False,renew,True,-0.050755406115480906
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|logistic|1|0.4",0.4,1,False,renew,True,-0.05203007217321576
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|logistic|1|0.4",0.4,2,True,end,True,0.03462622389745573
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|logistic|0|0.0",0.0,1,False,renew,False,-0.11529550922213316
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|logistic|0|0.0",0.0,2,False,renew,False,-0.07722873034065755
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|logistic|0|0.2",0.2,1,False,renew,True,-0.08546030473135524
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|logistic|0|0.2",0.2,2,False,renew,True,-0.050755406115480906
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|logistic|0|0.4",0.4,1,False,renew,True,-0.05203007217321576
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|logistic|0|0.4",0.4,2,True,end,True,0.03462622389745573
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|tree|1|0.0",0.0,1,False,renew with review,False,-0.032605653568564597
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|tree|1|0.0",0.0,2,True,renew with review,False,0.001036755517683563
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|tree|1|0.2",0.2,1,False,renew,True,-0.05407838415896865
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|tree|1|0.2",0.2,2,False,renew with review,True,-0.033109585945731046
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|tree|1|0.4",0.4,1,False,renew,True,-0.06383448171994427
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|tree|1|0.4",0.4,2,False,renew with review,True,-0.007133980063613321
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|tree|1|0.6",0.6,1,False,renew,True,-0.06112445461967331
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|tree|0|0.0",0.0,1,False,renew with review,False,-0.032605653568564597
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|tree|0|0.0",0.0,2,True,renew with review,False,0.001036755517683563
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|tree|0|0.2",0.2,1,False,renew,True,-0.05407838415896865
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|tree|0|0.2",0.2,2,False,renew,True,-0.033109585945731046
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|tree|0|0.4",0.4,1,False,renew,True,-0.06383448171994427
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|tree|0|0.4",0.4,2,False,renew with review,True,-0.007133980063613321
+nj,"Coverage, race",Moderate,"nj|Coverage, race|clean|1|tree|0|0.6",0.6,1,False,renew,True,-0.06112445461967331
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.051358070271399325
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.060783507411303284
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|logistic|1|0.2",0.2,1,False,renew,True,-0.051080080140049
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|logistic|1|0.2",0.2,2,False,renew,True,-0.0468228491653403
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.051358070271399325
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.060783507411303284
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|logistic|0|0.2",0.2,1,False,renew,True,-0.051080080140049
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|logistic|0|0.2",0.2,2,False,renew,True,-0.0468228491653403
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.059246819805760076
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.06465568092334334
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|tree|1|0.2",0.2,1,False,renew,True,-0.06001129266697347
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|tree|1|0.2",0.2,2,False,renew,True,-0.025617061814907416
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.061094292638870396
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.06714675549693971
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|tree|0|0.2",0.2,1,False,renew,True,-0.06206725809859659
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|tree|0|0.2",0.2,2,False,renew,True,-0.027046540878804204
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|boosted|1|0.0",0.0,1,False,renew,False,-0.07668126700769318
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.08558919068885751
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|boosted|0|0.0",0.0,1,False,renew,False,-0.0471919666724705
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.05690538889586144
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|boosted|0|0.2",0.2,1,False,renew,True,-0.04913789759192283
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|0|boosted|0|0.2",0.2,2,False,renew,True,-0.027379803738593944
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.05490436085779937
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|logistic|1|0.0",0.0,2,False,renew,False,-0.05936621752622445
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|logistic|1|0.2",0.2,1,False,renew,True,-0.054278883062261085
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|logistic|1|0.2",0.2,2,False,renew,True,-0.04771885440989454
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|logistic|0|0.0",0.0,1,False,renew,False,-0.05490436085779937
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|logistic|0|0.0",0.0,2,False,renew,False,-0.05936621752622445
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|logistic|0|0.2",0.2,1,False,renew,True,-0.054278883062261085
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|logistic|0|0.2",0.2,2,False,renew,True,-0.04771885440989454
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|tree|1|0.0",0.0,1,False,renew,False,-0.05514838178002579
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|tree|1|0.0",0.0,2,False,renew,False,-0.062473848563739276
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|tree|1|0.2",0.2,1,False,renew,True,-0.059526726348793635
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|tree|1|0.2",0.2,2,False,renew,True,-0.030087258107750592
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|tree|0|0.0",0.0,1,False,renew,False,-0.05514838178002579
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|tree|0|0.0",0.0,2,False,renew,False,-0.062473848563739276
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|tree|0|0.2",0.2,1,False,renew,True,-0.059526726348793635
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|tree|0|0.2",0.2,2,False,renew,True,-0.030087258107750592
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|boosted|1|0.0",0.0,1,False,renew,False,-0.04819531537776417
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|boosted|1|0.0",0.0,2,False,renew,False,-0.057885600197500886
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|boosted|1|0.2",0.2,1,False,renew,True,-0.051531196953968184
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|boosted|1|0.2",0.2,2,False,renew,True,-0.02901096373972012
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|boosted|0|0.0",0.0,1,False,renew,False,-0.04819531537776417
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|boosted|0|0.0",0.0,2,False,renew,False,-0.057885600197500886
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|boosted|0|0.2",0.2,1,False,renew,True,-0.051531196953968184
+nj,"Employment, sex",Moderate,"nj|Employment, sex|clean|1|boosted|0|0.2",0.2,2,False,renew,True,-0.02901096373972012
+nj,"Income, race",High,"nj|Income, race|clean|0|tree|1|0.0",0.0,1,False,renew with review,False,-0.03592602520436611
+nj,"Income, race",High,"nj|Income, race|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.04858757684070797
+nj,"Income, race",High,"nj|Income, race|clean|0|tree|1|0.2",0.2,1,True,end,True,0.007084727483806008
+nj,"Income, race",High,"nj|Income, race|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.03592602520436611
+nj,"Income, race",High,"nj|Income, race|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.04858757684070797
+nj,"Income, race",High,"nj|Income, race|clean|0|tree|0|0.2",0.2,1,True,end,True,0.007084727483806008
+nj,"Income, race",High,"nj|Income, race|clean|1|tree|1|0.0",0.0,1,False,renew with review,False,-0.009862753110556677
+nj,"Income, race",High,"nj|Income, race|clean|1|tree|1|0.0",0.0,2,False,renew,False,-0.01785320585315514
+nj,"Income, race",High,"nj|Income, race|clean|1|tree|0|0.0",0.0,1,False,renew with review,False,-0.009862753110556677
+nj,"Income, race",High,"nj|Income, race|clean|1|tree|0|0.0",0.0,2,False,end,False,-0.01785320585315514
+nj,"Income, race",High,"nj|Income, race|clean|1|boosted|1|0.0",0.0,1,False,renew with review,False,-0.012490199551747516
+nj,"Income, race",High,"nj|Income, race|clean|1|boosted|1|0.0",0.0,2,False,renew,False,-0.02354697242254572
+nj,"Income, race",High,"nj|Income, race|clean|1|boosted|0|0.0",0.0,1,False,renew with review,False,-0.012490199551747516
+nj,"Income, race",High,"nj|Income, race|clean|1|boosted|0|0.0",0.0,2,False,renew,False,-0.02354697242254572
+nj,"Income, sex",High,"nj|Income, sex|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.015334675041853096
+nj,"Income, sex",High,"nj|Income, sex|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.026189260258485836
+nj,"Income, sex",High,"nj|Income, sex|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.015334675041853096
+nj,"Income, sex",High,"nj|Income, sex|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.026189260258485836
+nj,"Income, sex",High,"nj|Income, sex|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.05889982285143652
+nj,"Income, sex",High,"nj|Income, sex|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.06597307291249427
+nj,"Income, sex",High,"nj|Income, sex|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.05420141826448205
+nj,"Income, sex",High,"nj|Income, sex|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.06412602533146838
+nj,"Income, sex",High,"nj|Income, sex|clean|0|boosted|1|0.0",0.0,1,False,renew,False,-0.037964844726177505
+nj,"Income, sex",High,"nj|Income, sex|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.053262061988174125
+nj,"Income, sex",High,"nj|Income, sex|clean|0|boosted|0|0.0",0.0,1,False,renew,False,-0.037964844726177505
+nj,"Income, sex",High,"nj|Income, sex|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.053262061988174125
+nj,"Income, sex",High,"nj|Income, sex|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.017070445241175236
+nj,"Income, sex",High,"nj|Income, sex|clean|1|logistic|1|0.0",0.0,2,False,renew,False,-0.027988949814185704
+nj,"Income, sex",High,"nj|Income, sex|clean|1|logistic|0|0.0",0.0,1,False,renew,False,-0.017070445241175236
+nj,"Income, sex",High,"nj|Income, sex|clean|1|logistic|0|0.0",0.0,2,False,renew,False,-0.027988949814185704
+nj,"Income, sex",High,"nj|Income, sex|clean|1|tree|1|0.0",0.0,1,False,renew,False,-0.0676745109519355
+nj,"Income, sex",High,"nj|Income, sex|clean|1|tree|1|0.0",0.0,2,False,renew,False,-0.06140398075417586
+nj,"Income, sex",High,"nj|Income, sex|clean|1|tree|1|0.2",0.2,1,False,renew,True,-0.019896253833730226
+nj,"Income, sex",High,"nj|Income, sex|clean|1|tree|0|0.0",0.0,1,False,renew,False,-0.061075028981826485
+nj,"Income, sex",High,"nj|Income, sex|clean|1|tree|0|0.0",0.0,2,False,renew,False,-0.04885557104113075
+nj,"Income, sex",High,"nj|Income, sex|clean|1|boosted|1|0.0",0.0,1,False,renew,False,-0.04642157933380037
+nj,"Income, sex",High,"nj|Income, sex|clean|1|boosted|1|0.0",0.0,2,False,renew,False,-0.05865257886143077
+nj,"Income, sex",High,"nj|Income, sex|clean|1|boosted|0|0.0",0.0,1,False,renew,False,-0.04642157933380037
+nj,"Income, sex",High,"nj|Income, sex|clean|1|boosted|0|0.0",0.0,2,False,renew,False,-0.05865257886143077
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.05247648708055824
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.053161166050248176
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|logistic|1|0.2",0.2,1,False,renew,True,-0.047298335123595325
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|logistic|1|0.2",0.2,2,False,renew,True,-0.032541158080473365
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.06410310841586536
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.06489686604234357
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|logistic|0|0.2",0.2,1,False,renew,True,-0.03121755783567376
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|logistic|0|0.2",0.2,2,False,renew,True,-0.017372557408950662
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.04218302547169972
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.06288613869624365
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|tree|1|0.2",0.2,1,False,renew,True,-0.033587772075367506
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|tree|1|0.2",0.2,2,False,renew,True,-0.01572096366882275
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.042793972363818766
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.062472578390544486
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|tree|0|0.2",0.2,1,False,renew,True,-0.03360520634115344
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|tree|0|0.2",0.2,2,False,renew,True,-0.015912705182849096
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|boosted|1|0.0",0.0,1,False,renew,False,-0.06660904343834356
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.060880565119035446
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|boosted|1|0.2",0.2,1,False,renew,True,-0.025875257507388782
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|boosted|1|0.2",0.2,2,False,renew with review,True,-0.00792218511762438
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|boosted|0|0.0",0.0,1,False,renew,False,-0.06391627872611844
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.0639022737535368
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|boosted|0|0.2",0.2,1,False,renew,True,-0.02324287858305557
+nj,"Loans, sex",High,"nj|Loans, sex|clean|0|boosted|0|0.2",0.2,2,False,renew with review,True,-0.005249238378394805
+nj,"Loans, sex",High,"nj|Loans, sex|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.06217157987760796
+nj,"Loans, sex",High,"nj|Loans, sex|clean|1|logistic|1|0.0",0.0,2,False,renew,False,-0.046807600460961774
+nj,"Loans, sex",High,"nj|Loans, sex|clean|1|logistic|1|0.2",0.2,1,False,renew,True,-0.04513546427473453
+nj,"Loans, sex",High,"nj|Loans, sex|clean|1|logistic|1|0.2",0.2,2,False,renew,True,-0.015305916970291655
+nj,"Loans, sex",High,"nj|Loans, sex|clean|1|logistic|0|0.0",0.0,1,False,renew,False,-0.037074304320221685
+nj,"Loans, sex",High,"nj|Loans, sex|clean|1|logistic|0|0.0",0.0,2,False,renew with review,False,-0.02601244659208629
+nj,"Loans, sex",High,"nj|Loans, sex|clean|1|logistic|0|0.2",0.2,1,False,renew,True,-0.05174463819238084
+nj,"Loans, sex",High,"nj|Loans, sex|clean|1|logistic|0|0.2",0.2,2,False,renew with review,True,-0.018501016154463812
+nj,"Loans, sex",High,"nj|Loans, sex|clean|1|boosted|1|0.0",0.0,1,False,renew,False,-0.05687933477035062
+nj,"Loans, sex",High,"nj|Loans, sex|clean|1|boosted|1|0.0",0.0,2,False,renew,False,-0.06541950434127813
+nj,"Loans, sex",High,"nj|Loans, sex|clean|1|boosted|1|0.2",0.2,1,False,renew,True,-0.03171557830781718
+nj,"Loans, sex",High,"nj|Loans, sex|clean|1|boosted|1|0.2",0.2,2,False,end,True,-0.003335625335948833
+nj,"Loans, sex",High,"nj|Loans, sex|clean|1|boosted|0|0.0",0.0,1,False,renew,False,-0.05687933477035062
+nj,"Loans, sex",High,"nj|Loans, sex|clean|1|boosted|0|0.0",0.0,2,False,renew,False,-0.06541950434127813
+nj,"Loans, sex",High,"nj|Loans, sex|clean|1|boosted|0|0.2",0.2,1,False,renew,True,-0.03171557830781718
+nj,"Loans, sex",High,"nj|Loans, sex|clean|1|boosted|0|0.2",0.2,2,False,renew with review,True,-0.003335625335948833
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.10297109902994567
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.10502410485126618
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|logistic|1|0.2",0.2,1,False,renew,True,-0.07460128336174293
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|logistic|1|0.2",0.2,2,False,renew,True,-0.04143942501883052
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|logistic|1|0.4",0.4,1,False,renew,True,-0.04147916354607478
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.10297109902994567
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.10502410485126618
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|logistic|0|0.2",0.2,1,False,renew,True,-0.07460128336174293
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|logistic|0|0.2",0.2,2,False,renew,True,-0.04143942501883052
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|logistic|0|0.4",0.4,1,False,renew,True,-0.04147916354607478
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.09832162342452094
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.1171788555910886
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|tree|1|0.2",0.2,1,False,renew,True,-0.10587354287071349
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|tree|1|0.2",0.2,2,False,renew,True,-0.1310677444799775
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|tree|1|0.4",0.4,1,False,renew,True,-0.1113277069151859
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|tree|1|0.4",0.4,2,False,renew,True,-0.037221955465385814
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.09832162342452094
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.1171788555910886
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|tree|0|0.2",0.2,1,False,renew,True,-0.10587354287071349
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|tree|0|0.2",0.2,2,False,renew,True,-0.1310677444799775
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|tree|0|0.4",0.4,1,False,renew,True,-0.1113277069151859
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|tree|0|0.4",0.4,2,False,renew,True,-0.037221955465385814
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|boosted|1|0.0",0.0,1,False,renew,False,-0.10871775768296366
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.12762382385932447
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|boosted|1|0.2",0.2,1,False,renew,True,-0.11585012604881217
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|boosted|1|0.2",0.2,2,False,renew,True,-0.12062926984989658
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|boosted|1|0.4",0.4,1,False,renew,True,-0.1065210033620107
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|boosted|1|0.4",0.4,2,False,renew,True,-0.02278366841363083
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|boosted|0|0.0",0.0,1,False,renew,False,-0.10871775768296366
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.12762382385932447
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|boosted|0|0.2",0.2,1,False,renew,True,-0.11585012604881217
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|boosted|0|0.2",0.2,2,False,renew,True,-0.12062926984989658
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|boosted|0|0.4",0.4,1,False,renew,True,-0.1065210033620107
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|0|boosted|0|0.4",0.4,2,False,renew,True,-0.02278366841363083
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.17800951696429557
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|logistic|1|0.0",0.0,2,False,renew,False,-0.1828052802253462
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|logistic|1|0.2",0.2,1,False,renew,True,-0.16441304402552043
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|logistic|1|0.2",0.2,2,False,renew,True,-0.13810396789068474
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|logistic|1|0.4",0.4,1,False,renew,True,-0.13885140808081992
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|logistic|1|0.4",0.4,2,False,renew,True,-0.07205070637063687
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|logistic|1|0.6",0.6,1,False,renew,True,-0.1095455325047831
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|logistic|1|0.6",0.6,2,False,renew with review,True,-0.001957947543587246
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|logistic|0|0.0",0.0,1,False,renew,False,-0.17800951696429557
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|logistic|0|0.0",0.0,2,False,renew,False,-0.1828052802253462
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|logistic|0|0.2",0.2,1,False,renew,True,-0.16441304402552043
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|logistic|0|0.2",0.2,2,False,renew,True,-0.13810396789068474
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|logistic|0|0.4",0.4,1,False,renew,True,-0.13885140808081992
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|logistic|0|0.4",0.4,2,False,renew,True,-0.07205070637063687
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|logistic|0|0.6",0.6,1,False,renew,True,-0.1095455325047831
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|logistic|0|0.6",0.6,2,False,renew with review,True,-0.001957947543587246
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|tree|1|0.0",0.0,1,False,renew,False,-0.0877646937056179
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|tree|1|0.0",0.0,2,False,renew,False,-0.11935958634905686
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|tree|1|0.2",0.2,1,False,renew,True,-0.09510683761163846
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|tree|1|0.2",0.2,2,False,renew,True,-0.12095339327073262
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|tree|1|0.4",0.4,1,False,renew,True,-0.10370763475869116
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|tree|1|0.4",0.4,2,False,renew,True,-0.05094208767710934
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|tree|0|0.0",0.0,1,False,renew,False,-0.0877646937056179
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|tree|0|0.0",0.0,2,False,renew,False,-0.11935958634905686
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|tree|0|0.2",0.2,1,False,renew,True,-0.09510683761163846
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|tree|0|0.2",0.2,2,False,renew,True,-0.12095339327073262
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|tree|0|0.4",0.4,1,False,renew,True,-0.10370763475869116
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|tree|0|0.4",0.4,2,False,renew,True,-0.05094208767710934
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|boosted|1|0.0",0.0,1,False,renew,False,-0.1153720085734612
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|boosted|1|0.0",0.0,2,False,renew,False,-0.14033996911409913
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|boosted|1|0.2",0.2,1,False,renew,True,-0.12355325464016981
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|boosted|1|0.2",0.2,2,False,renew,True,-0.10727678938507118
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|boosted|1|0.4",0.4,1,False,renew,True,-0.0942077446397645
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|boosted|1|0.4",0.4,2,False,renew,True,-0.02386865054605264
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|boosted|0|0.0",0.0,1,False,renew,False,-0.1153720085734612
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|boosted|0|0.0",0.0,2,False,renew,False,-0.14033996911409913
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|boosted|0|0.2",0.2,1,False,renew,True,-0.12355325464016981
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|boosted|0|0.2",0.2,2,False,renew,True,-0.10727678938507118
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|boosted|0|0.4",0.4,1,False,renew,True,-0.0942077446397645
+va,"Full-time work, sex",Low,"va|Full-time work, sex|clean|1|boosted|0|0.4",0.4,2,False,renew,True,-0.02386865054605264
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.0721111683461575
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.07452353058087813
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|logistic|1|0.2",0.2,1,False,renew with review,True,-0.04460400502237527
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|logistic|1|0.2",0.2,2,False,renew with review,True,-0.013207478736411482
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|logistic|1|0.4",0.4,1,True,end,True,0.0018143330865072471
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.0721111683461575
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.07452353058087813
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|logistic|0|0.2",0.2,1,False,renew,True,-0.04460400502237527
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|logistic|0|0.2",0.2,2,False,end,True,-0.013207478736411482
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|logistic|0|0.4",0.4,1,True,renew with review,True,0.0018143330865072471
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.041129390554071055
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.04240934681638203
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|tree|1|0.2",0.2,1,False,renew with review,True,-0.014195293132867604
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|tree|1|0.2",0.2,2,True,end,True,0.012426146703059637
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.057411062103602584
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.0599126047002162
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|tree|0|0.2",0.2,1,False,renew,True,-0.031050030584977906
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|tree|0|0.2",0.2,2,True,renew with review,True,0.0009049426577100728
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|boosted|1|0.0",0.0,1,False,renew,False,-0.05801762364977314
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.04028514848836692
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|boosted|1|0.2",0.2,1,False,renew,True,-0.06090872548080431
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|boosted|1|0.2",0.2,2,False,renew,True,-0.03405766338834593
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|boosted|0|0.0",0.0,1,False,renew,False,-0.05801762364977314
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.04028514848836692
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|boosted|0|0.2",0.2,1,False,renew,True,-0.06090872548080431
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|0|boosted|0|0.2",0.2,2,False,renew,True,-0.03405766338834593
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.03693721848839532
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|logistic|1|0.0",0.0,2,False,renew with review,False,-0.011401158081366602
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|logistic|1|0.2",0.2,1,False,renew,True,-0.04464682337114512
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|logistic|1|0.2",0.2,2,False,renew,True,-0.03407026228611981
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|logistic|1|0.4",0.4,1,False,renew with review,True,-0.03978445639226047
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|logistic|0|0.0",0.0,1,False,renew,False,-0.03693721848839532
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|logistic|0|0.0",0.0,2,False,renew with review,False,-0.011401158081366602
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|logistic|0|0.2",0.2,1,False,renew,True,-0.04464682337114512
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|logistic|0|0.2",0.2,2,False,renew,True,-0.03407026228611981
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|logistic|0|0.4",0.4,1,False,renew with review,True,-0.03978445639226047
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|tree|1|0.0",0.0,1,False,renew,False,-0.06893767544543133
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|tree|1|0.0",0.0,2,False,renew,False,-0.05927119617416865
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|tree|1|0.2",0.2,1,False,renew,True,-0.07150754373968127
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|tree|1|0.2",0.2,2,False,renew with review,True,-0.036007771612895145
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|tree|1|0.4",0.4,1,False,renew with review,True,-0.0302491870834809
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|tree|0|0.0",0.0,1,False,renew,False,-0.06901402297940601
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|tree|0|0.0",0.0,2,False,renew,False,-0.059728443544996235
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|tree|0|0.2",0.2,1,False,renew,True,-0.07158389127365594
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|tree|0|0.2",0.2,2,False,renew,True,-0.03518966416811742
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|tree|0|0.4",0.4,1,False,renew,True,-0.03111442001223408
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|boosted|1|0.0",0.0,1,False,renew,False,-0.04843675616029933
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|boosted|1|0.0",0.0,2,False,renew with review,False,-0.026659678388750552
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|boosted|1|0.2",0.2,1,False,renew,True,-0.05454019335914287
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|boosted|1|0.2",0.2,2,False,renew,True,-0.047006681074855616
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|boosted|0|0.0",0.0,1,False,renew,False,-0.04843675616029933
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|boosted|0|0.0",0.0,2,False,renew,False,-0.026659678388750552
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|boosted|0|0.2",0.2,1,False,renew,True,-0.05454019335914287
+va,"Coverage, race",Moderate,"va|Coverage, race|clean|1|boosted|0|0.2",0.2,2,False,renew,True,-0.047006681074855616
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.10475146749959607
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.09769792844271596
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|logistic|1|0.2",0.2,1,False,renew,True,-0.07023921560520541
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|logistic|1|0.2",0.2,2,False,renew,True,-0.047415173340188965
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.10475146749959607
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.09769792844271596
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|logistic|0|0.2",0.2,1,False,renew,True,-0.07023921560520541
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|logistic|0|0.2",0.2,2,False,renew,True,-0.047415173340188965
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.08730170008170635
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.09949629667137677
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|tree|1|0.2",0.2,1,False,renew,True,-0.07522912658989112
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|tree|1|0.2",0.2,2,False,renew,True,-0.039545605452999566
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.08730170008170635
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.09949629667137677
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|tree|0|0.2",0.2,1,False,renew,True,-0.07522912658989112
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|tree|0|0.2",0.2,2,False,renew,True,-0.039545605452999566
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|boosted|1|0.0",0.0,1,False,renew,False,-0.09063266503254064
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.10772881387442279
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|boosted|1|0.2",0.2,1,False,renew,True,-0.061930429396707454
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|boosted|1|0.2",0.2,2,False,renew,True,-0.03144621336603526
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|boosted|0|0.0",0.0,1,False,renew,False,-0.09063266503254064
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.10772881387442279
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|boosted|0|0.2",0.2,1,False,renew,True,-0.061930429396707454
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|0|boosted|0|0.2",0.2,2,False,renew,True,-0.03144621336603526
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.108416360171525
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|logistic|1|0.0",0.0,2,False,renew,False,-0.10863500017062089
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|logistic|1|0.2",0.2,1,False,renew,True,-0.07114894636917635
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|logistic|1|0.2",0.2,2,False,renew,True,-0.04019864250845728
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|logistic|0|0.0",0.0,1,False,renew,False,-0.108416360171525
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|logistic|0|0.0",0.0,2,False,renew,False,-0.10863500017062089
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|logistic|0|0.2",0.2,1,False,renew,True,-0.07114894636917635
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|logistic|0|0.2",0.2,2,False,renew,True,-0.04019864250845728
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|tree|1|0.0",0.0,1,False,renew,False,-0.08444843614371739
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|tree|1|0.0",0.0,2,False,renew,False,-0.09693080731304204
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|tree|1|0.2",0.2,1,False,renew,True,-0.08132668796473713
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|tree|1|0.2",0.2,2,False,renew,True,-0.038145384954260675
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|tree|0|0.0",0.0,1,False,renew,False,-0.0846565526889827
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|tree|0|0.0",0.0,2,False,renew,False,-0.09683565102495428
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|tree|0|0.2",0.2,1,False,renew,True,-0.0815348045100025
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|tree|0|0.2",0.2,2,False,renew,True,-0.03808907547737572
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|boosted|1|0.0",0.0,1,False,renew,False,-0.05932881545551982
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|boosted|1|0.0",0.0,2,False,renew,False,-0.08340424311428674
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|boosted|1|0.2",0.2,1,False,renew,True,-0.04472179420818623
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|boosted|1|0.2",0.2,2,True,end,True,0.005004745538493061
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|boosted|0|0.0",0.0,1,False,renew,False,-0.10145941582600665
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|boosted|0|0.0",0.0,2,False,renew,False,-0.10982811341085352
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|boosted|0|0.2",0.2,1,False,renew,True,-0.08369259642967586
+va,"Employment, sex",Moderate,"va|Employment, sex|clean|1|boosted|0|0.2",0.2,2,False,renew,True,-0.04086505624960035
+va,"Income, race",High,"va|Income, race|clean|0|logistic|1|0.0",0.0,1,False,renew with review,False,-0.033121106637834574
+va,"Income, race",High,"va|Income, race|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.05586009089567928
+va,"Income, race",High,"va|Income, race|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.033121106637834574
+va,"Income, race",High,"va|Income, race|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.05586009089567928
+va,"Income, race",High,"va|Income, race|clean|0|tree|1|0.0",0.0,1,False,renew with review,False,-0.015525360494770324
+va,"Income, race",High,"va|Income, race|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.02590421971761897
+va,"Income, race",High,"va|Income, race|clean|0|tree|0|0.0",0.0,1,False,renew with review,False,-0.015525360494770324
+va,"Income, race",High,"va|Income, race|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.02590421971761897
+va,"Income, race",High,"va|Income, race|clean|1|boosted|1|0.0",0.0,1,True,end,False,0.013717009141360037
+va,"Income, race",High,"va|Income, race|clean|1|boosted|0|0.0",0.0,1,True,end,False,0.013717009141360037
+va,"Income, sex",High,"va|Income, sex|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.05278545024436937
+va,"Income, sex",High,"va|Income, sex|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.05032076268165592
+va,"Income, sex",High,"va|Income, sex|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.05278545024436937
+va,"Income, sex",High,"va|Income, sex|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.05032076268165592
+va,"Income, sex",High,"va|Income, sex|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.03913769191652111
+va,"Income, sex",High,"va|Income, sex|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.04173827116757872
+va,"Income, sex",High,"va|Income, sex|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.03913769191652111
+va,"Income, sex",High,"va|Income, sex|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.04173827116757872
+va,"Income, sex",High,"va|Income, sex|clean|0|boosted|1|0.0",0.0,1,False,renew,False,-0.04726330347857549
+va,"Income, sex",High,"va|Income, sex|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.055649991168191415
+va,"Income, sex",High,"va|Income, sex|clean|0|boosted|0|0.0",0.0,1,False,renew,False,-0.04726330347857549
+va,"Income, sex",High,"va|Income, sex|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.055649991168191415
+va,"Income, sex",High,"va|Income, sex|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.03961623130517672
+va,"Income, sex",High,"va|Income, sex|clean|1|logistic|1|0.0",0.0,2,False,renew,False,-0.04200469954966618
+va,"Income, sex",High,"va|Income, sex|clean|1|logistic|0|0.0",0.0,1,False,renew,False,-0.03961623130517672
+va,"Income, sex",High,"va|Income, sex|clean|1|logistic|0|0.0",0.0,2,False,renew,False,-0.04200469954966618
+va,"Income, sex",High,"va|Income, sex|clean|1|tree|1|0.0",0.0,1,False,renew,False,-0.0677327308488466
+va,"Income, sex",High,"va|Income, sex|clean|1|tree|1|0.0",0.0,2,False,renew,False,-0.060131725426367966
+va,"Income, sex",High,"va|Income, sex|clean|1|tree|0|0.0",0.0,1,False,renew,False,-0.0677327308488466
+va,"Income, sex",High,"va|Income, sex|clean|1|tree|0|0.0",0.0,2,False,renew,False,-0.060131725426367966
+va,"Income, sex",High,"va|Income, sex|clean|1|boosted|1|0.0",0.0,1,False,renew,False,-0.043528917819539104
+va,"Income, sex",High,"va|Income, sex|clean|1|boosted|1|0.0",0.0,2,False,renew,False,-0.054170198730213615
+va,"Income, sex",High,"va|Income, sex|clean|1|boosted|0|0.0",0.0,1,False,renew,False,-0.043528917819539104
+va,"Income, sex",High,"va|Income, sex|clean|1|boosted|0|0.0",0.0,2,False,renew,False,-0.054170198730213615
+va,"Loans, race",High,"va|Loans, race|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.0566969224883217
+va,"Loans, race",High,"va|Loans, race|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.06041553351104073
+va,"Loans, race",High,"va|Loans, race|clean|0|logistic|0|0.0",0.0,1,False,renew with review,False,-0.0566969224883217
+va,"Loans, race",High,"va|Loans, race|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.06041553351104073
+va,"Loans, race",High,"va|Loans, race|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.04784597052693279
+va,"Loans, race",High,"va|Loans, race|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.06090759299451115
+va,"Loans, race",High,"va|Loans, race|clean|0|tree|1|0.2",0.2,1,False,renew,True,-0.03851121429886345
+va,"Loans, race",High,"va|Loans, race|clean|0|tree|1|0.2",0.2,2,True,renew with review,True,0.0053165049608033255
+va,"Loans, race",High,"va|Loans, race|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.04784597052693279
+va,"Loans, race",High,"va|Loans, race|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.06090759299451115
+va,"Loans, race",High,"va|Loans, race|clean|0|tree|0|0.2",0.2,1,False,renew,True,-0.03851121429886345
+va,"Loans, race",High,"va|Loans, race|clean|0|tree|0|0.2",0.2,2,True,end,True,0.0053165049608033255
+va,"Loans, race",High,"va|Loans, race|clean|0|boosted|1|0.0",0.0,1,False,renew with review,False,-0.025915022178256364
+va,"Loans, race",High,"va|Loans, race|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.05929907285049013
+va,"Loans, race",High,"va|Loans, race|clean|0|boosted|0|0.0",0.0,1,False,renew with review,False,-0.025915022178256364
+va,"Loans, race",High,"va|Loans, race|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.05929907285049013
+va,"Loans, race",High,"va|Loans, race|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.010573459972608223
+va,"Loans, race",High,"va|Loans, race|clean|1|logistic|1|0.0",0.0,2,False,renew with review,False,-0.004484775233674021
+va,"Loans, race",High,"va|Loans, race|clean|1|logistic|0|0.0",0.0,1,False,renew with review,False,-0.010573459972608223
+va,"Loans, race",High,"va|Loans, race|clean|1|logistic|0|0.0",0.0,2,False,renew with review,False,-0.004484775233674021
+va,"Loans, race",High,"va|Loans, race|clean|1|boosted|1|0.0",0.0,1,False,renew,False,-0.04625126028237303
+va,"Loans, race",High,"va|Loans, race|clean|1|boosted|1|0.0",0.0,2,False,renew,False,-0.04834875835982633
+va,"Loans, race",High,"va|Loans, race|clean|1|boosted|0|0.0",0.0,1,False,renew,False,-0.04625126028237303
+va,"Loans, race",High,"va|Loans, race|clean|1|boosted|0|0.0",0.0,2,False,renew,False,-0.04834875835982633
+va,"Loans, sex",High,"va|Loans, sex|clean|0|logistic|1|0.0",0.0,1,False,renew with review,False,-0.017311315401203065
+va,"Loans, sex",High,"va|Loans, sex|clean|0|logistic|1|0.0",0.0,2,False,renew with review,False,-0.024975115563698136
+va,"Loans, sex",High,"va|Loans, sex|clean|0|logistic|1|0.2",0.2,1,False,renew with review,True,-0.024988083077970735
+va,"Loans, sex",High,"va|Loans, sex|clean|0|logistic|1|0.2",0.2,2,True,end,True,0.005524090918612445
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.16431705624518794
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.16367727540023486
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|logistic|1|0.2",0.2,1,False,renew,True,-0.13610469410104836
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|logistic|1|0.2",0.2,2,False,renew,True,-0.10725067305702335
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|logistic|1|0.4",0.4,1,False,renew,True,-0.11199594826878373
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|logistic|1|0.4",0.4,2,False,renew,True,-0.042381617233453406
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|logistic|1|0.6",0.6,1,False,renew,True,-0.08446752217662329
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|logistic|1|0.6",0.6,2,True,end,True,0.01249433038887604
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.16431705624518794
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.16367727540023486
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|logistic|0|0.2",0.2,1,False,renew,True,-0.13610469410104836
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|logistic|0|0.2",0.2,2,False,renew,True,-0.10725067305702335
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|logistic|0|0.4",0.4,1,False,renew,True,-0.11199594826878373
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|logistic|0|0.4",0.4,2,False,renew,True,-0.042381617233453406
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|logistic|0|0.6",0.6,1,False,renew,True,-0.08446752217662329
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|logistic|0|0.6",0.6,2,True,end,True,0.01249433038887604
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.08395536326670588
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.10419770907059045
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|tree|1|0.2",0.2,1,False,renew,True,-0.08905040539878506
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|tree|1|0.2",0.2,2,False,renew,True,-0.11933746785076565
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|tree|1|0.4",0.4,1,False,renew,True,-0.1004162686165001
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|tree|1|0.4",0.4,2,False,renew,True,-0.04206317426013856
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|tree|1|0.6",0.6,1,False,renew,True,-0.08716163567827212
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.08395536326670588
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.10419770907059045
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|tree|0|0.2",0.2,1,False,renew,True,-0.08905040539878506
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|tree|0|0.2",0.2,2,False,renew,True,-0.11933746785076565
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|tree|0|0.4",0.4,1,False,renew,True,-0.1004162686165001
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|tree|0|0.4",0.4,2,False,renew,True,-0.04206317426013856
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|tree|0|0.6",0.6,1,False,renew,True,-0.08716163567827212
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|boosted|1|0.0",0.0,1,False,renew,False,-0.11507258709226303
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.1372671819705718
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|boosted|1|0.2",0.2,1,False,renew,True,-0.11474090556977096
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|boosted|1|0.2",0.2,2,False,renew,True,-0.0814779493044287
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|boosted|1|0.4",0.4,1,False,renew,True,-0.07951819889284523
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|boosted|1|0.4",0.4,2,False,renew with review,True,-0.0017053786634913526
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|boosted|0|0.0",0.0,1,False,renew,False,-0.11507258709226303
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.1372671819705718
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|boosted|0|0.2",0.2,1,False,renew,True,-0.11474090556977096
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|boosted|0|0.2",0.2,2,False,renew,True,-0.0814779493044287
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|boosted|0|0.4",0.4,1,False,renew,True,-0.07951819889284523
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|0|boosted|0|0.4",0.4,2,False,end,True,-0.0017053786634913526
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.16355493840341634
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|logistic|1|0.0",0.0,2,False,renew,False,-0.16400392395194135
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|logistic|1|0.2",0.2,1,False,renew,True,-0.14038660464262293
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|logistic|1|0.2",0.2,2,False,renew,True,-0.1038729797755113
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|logistic|1|0.4",0.4,1,False,renew,True,-0.10935300628406946
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|logistic|1|0.4",0.4,2,False,renew,True,-0.0471879349788194
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|logistic|1|0.6",0.6,1,False,renew,True,-0.08361991232835436
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|logistic|1|0.6",0.6,2,True,renew with review,True,0.007774160128003527
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|logistic|0|0.0",0.0,1,False,renew,False,-0.16355493840341634
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|logistic|0|0.0",0.0,2,False,renew,False,-0.16400392395194135
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|logistic|0|0.2",0.2,1,False,renew,True,-0.14038660464262293
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|logistic|0|0.2",0.2,2,False,renew,True,-0.1038729797755113
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|logistic|0|0.4",0.4,1,False,renew,True,-0.10935300628406946
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|logistic|0|0.4",0.4,2,False,renew,True,-0.0471879349788194
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|logistic|0|0.6",0.6,1,False,renew,True,-0.08361991232835436
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|logistic|0|0.6",0.6,2,True,end,True,0.007774160128003527
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|tree|1|0.0",0.0,1,False,renew,False,-0.08789842594819447
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|tree|1|0.0",0.0,2,False,renew,False,-0.1127910225367853
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|tree|1|0.2",0.2,1,False,renew,True,-0.09299346808027364
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|tree|1|0.2",0.2,2,False,renew,True,-0.11559963838681336
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|tree|1|0.4",0.4,1,False,renew,True,-0.09358135755705199
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|tree|1|0.4",0.4,2,False,renew,True,-0.03927296712561429
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|tree|1|0.6",0.6,1,False,renew,True,-0.0805162522608947
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|tree|0|0.0",0.0,1,False,renew,False,-0.08789842594819447
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|tree|0|0.0",0.0,2,False,renew,False,-0.1127910225367853
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|tree|0|0.2",0.2,1,False,renew,True,-0.09299346808027364
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|tree|0|0.2",0.2,2,False,renew,True,-0.11559963838681336
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|tree|0|0.4",0.4,1,False,renew,True,-0.09358135755705199
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|tree|0|0.4",0.4,2,False,renew,True,-0.03927296712561429
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|tree|0|0.6",0.6,1,False,renew,True,-0.0805162522608947
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|boosted|1|0.0",0.0,1,False,renew,False,-0.13003496778467322
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|boosted|1|0.0",0.0,2,False,renew,False,-0.13034879962146112
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|boosted|1|0.2",0.2,1,False,renew,True,-0.09660759324419271
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|boosted|1|0.2",0.2,2,False,renew,True,-0.0604831896972709
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|boosted|1|0.4",0.4,1,False,renew,True,-0.06078644252178528
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|boosted|0|0.0",0.0,1,False,renew,False,-0.13003496778467322
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|boosted|0|0.0",0.0,2,False,renew,False,-0.13034879962146112
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|boosted|0|0.2",0.2,1,False,renew,True,-0.09660759324419271
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|boosted|0|0.2",0.2,2,False,renew,True,-0.0604831896972709
+wa,"Full-time work, sex",Low,"wa|Full-time work, sex|clean|1|boosted|0|0.4",0.4,1,False,renew,True,-0.06078644252178528
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|logistic|1|0.0",0.0,1,False,renew with review,False,-0.020742709418826194
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|logistic|1|0.0",0.0,2,True,end,False,0.009478324348607348
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|logistic|1|0.2",0.2,1,False,end,True,-0.020742709418826194
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|logistic|1|0.4",0.4,1,False,renew with review,True,-0.024971039228551345
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|logistic|1|0.4",0.4,2,True,end,True,0.025905656524402687
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|logistic|1|0.6",0.6,1,False,renew with review,True,-0.0019360812506161729
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|logistic|0|0.0",0.0,1,False,renew with review,False,-0.020742709418826194
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|logistic|0|0.0",0.0,2,True,end,False,0.009478324348607348
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|logistic|0|0.2",0.2,1,False,renew with review,True,-0.020742709418826194
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|logistic|0|0.2",0.2,2,False,renew with review,True,-0.04476695867026059
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|logistic|0|0.4",0.4,1,False,renew with review,True,-0.024971039228551345
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|logistic|0|0.4",0.4,2,True,end,True,0.025905656524402687
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|logistic|0|0.6",0.6,1,False,end,True,-0.0019360812506161729
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|tree|1|0.0",0.0,1,False,renew with review,False,-0.04979685412893159
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|tree|1|0.2",0.2,1,False,end,True,-0.030406272411480084
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|tree|1|0.4",0.4,1,True,renew with review,True,0.005604807920929933
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|tree|0|0.0",0.0,1,False,renew with review,False,-0.04979685412893159
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|tree|0|0.2",0.2,1,False,renew with review,True,-0.030406272411480084
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|tree|0|0.4",0.4,1,True,end,True,0.005604807920929933
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|boosted|1|0.0",0.0,1,False,renew with review,False,-0.04825687175066862
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|boosted|1|0.0",0.0,2,False,renew with review,False,-0.0151454402515723
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|boosted|1|0.2",0.2,1,False,renew,True,-0.06728435589443185
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|boosted|1|0.2",0.2,2,True,renew with review,True,0.0012732285072493132
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|boosted|1|0.4",0.4,1,False,renew,True,-0.05882769627498152
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|boosted|1|0.6",0.6,1,False,renew with review,True,-0.018182048392365924
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|boosted|0|0.0",0.0,1,False,renew with review,False,-0.04825687175066862
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|boosted|0|0.0",0.0,2,False,renew with review,False,-0.0151454402515723
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|boosted|0|0.2",0.2,1,False,renew with review,True,-0.06728435589443185
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|boosted|0|0.2",0.2,2,True,renew with review,True,0.0012732285072493132
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|boosted|0|0.4",0.4,1,False,renew with review,True,-0.05882769627498152
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|0|boosted|0|0.6",0.6,1,False,renew with review,True,-0.018182048392365924
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.060573776350228065
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|logistic|1|0.0",0.0,2,False,renew with review,False,-0.017826819407008088
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|logistic|1|0.2",0.2,1,False,renew with review,True,-0.06468629243804047
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|logistic|1|0.2",0.2,2,False,renew with review,True,-0.03669474393530997
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|logistic|1|0.4",0.4,1,False,end,True,-0.020364962798151254
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|logistic|0|0.0",0.0,1,False,renew with review,False,-0.060573776350228065
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|logistic|0|0.0",0.0,2,False,renew with review,False,-0.017826819407008088
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|logistic|0|0.2",0.2,1,False,renew with review,True,-0.06468629243804047
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|logistic|0|0.2",0.2,2,False,renew with review,True,-0.03669474393530997
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|logistic|0|0.4",0.4,1,False,renew with review,True,-0.020364962798151254
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|logistic|0|0.4",0.4,2,True,end,True,0.04895548294874419
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|tree|0|0.0",0.0,1,False,renew with review,False,-0.051040915309041146
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|tree|0|0.0",0.0,2,False,renew with review,False,-0.0023259138247906375
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|tree|0|0.2",0.2,1,False,renew,True,-0.06161173983335405
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|tree|0|0.2",0.2,2,True,end,True,0.05275883193792119
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|tree|0|0.4",0.4,1,False,renew with review,True,-0.07218256435766696
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|boosted|1|0.0",0.0,1,False,renew with review,False,-0.03506853525109105
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|boosted|1|0.0",0.0,2,False,renew with review,False,-0.0019050025670645787
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|boosted|1|0.2",0.2,1,False,renew,True,-0.0477535246802665
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|boosted|1|0.2",0.2,2,True,end,True,0.002039003471513201
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|boosted|1|0.4",0.4,1,False,renew with review,True,-0.04826151672198453
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|boosted|1|0.4",0.4,2,True,end,True,0.0655983255054115
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|boosted|0|0.0",0.0,1,False,renew with review,False,-0.03506853525109105
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|boosted|0|0.0",0.0,2,False,renew with review,False,-0.0019050025670645787
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|boosted|0|0.2",0.2,1,False,renew with review,True,-0.0477535246802665
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|boosted|0|0.2",0.2,2,True,end,True,0.002039003471513201
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|boosted|0|0.4",0.4,1,False,renew with review,True,-0.04826151672198453
+wa,"Coverage, race",Moderate,"wa|Coverage, race|clean|1|boosted|0|0.4",0.4,2,True,end,True,0.0655983255054115
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.09728417201744255
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.08436095422222434
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|logistic|1|0.2",0.2,1,False,renew,True,-0.07613745816068929
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|logistic|1|0.2",0.2,2,False,renew,True,-0.029938240048189013
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.09728417201744255
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.08436095422222434
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|logistic|0|0.2",0.2,1,False,renew,True,-0.07613745816068929
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|logistic|0|0.2",0.2,2,False,renew,True,-0.029938240048189013
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.06565062080676548
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.0740166589871602
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|tree|1|0.2",0.2,1,False,renew,True,-0.06544819165696791
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|tree|1|0.2",0.2,2,False,renew,True,-0.011242976137767813
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.06565062080676548
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.0740166589871602
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|tree|0|0.2",0.2,1,False,renew,True,-0.06544819165696791
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|tree|0|0.2",0.2,2,False,renew,True,-0.011242976137767813
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|boosted|1|0.0",0.0,1,False,renew,False,-0.08744255138609236
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.08056072165122696
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|boosted|1|0.2",0.2,1,False,renew,True,-0.037129958352451364
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|boosted|0|0.0",0.0,1,False,renew,False,-0.057741551886986264
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.06628410848846727
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|boosted|0|0.2",0.2,1,False,renew,True,-0.05828136295311315
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|0|boosted|0|0.2",0.2,2,False,renew with review,True,-0.014801343446666504
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.10311179283874611
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|logistic|1|0.0",0.0,2,False,renew,False,-0.09391085597204346
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|logistic|1|0.2",0.2,1,False,renew,True,-0.08294317456789069
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|logistic|1|0.2",0.2,2,False,renew,True,-0.030268631604825624
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|logistic|0|0.0",0.0,1,False,renew,False,-0.10311179283874611
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|logistic|0|0.0",0.0,2,False,renew,False,-0.09391085597204346
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|logistic|0|0.2",0.2,1,False,renew,True,-0.08294317456789069
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|logistic|0|0.2",0.2,2,False,renew,True,-0.030268631604825624
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|tree|1|0.0",0.0,1,False,renew,False,-0.07440511059910948
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|tree|1|0.0",0.0,2,False,renew,False,-0.08468479980239124
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|tree|1|0.2",0.2,1,False,renew,True,-0.0692046698463239
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|tree|1|0.2",0.2,2,False,renew,True,-0.013162904870202219
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|tree|0|0.0",0.0,1,False,renew,False,-0.07404846279881439
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|tree|0|0.0",0.0,2,False,renew,False,-0.08452198634789587
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|tree|0|0.2",0.2,1,False,renew,True,-0.06940852187876789
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|tree|0|0.2",0.2,2,False,renew with review,True,-0.0132463158248598
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|boosted|1|0.0",0.0,1,False,renew,False,-0.09174714086248525
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|boosted|1|0.0",0.0,2,False,renew,False,-0.08382539862629557
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|boosted|1|0.2",0.2,1,False,renew,True,-0.04066050793601905
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|boosted|0|0.0",0.0,1,False,renew,False,-0.09239720254327982
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|boosted|0|0.0",0.0,2,False,renew,False,-0.09709464477136448
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|boosted|0|0.2",0.2,1,False,renew,True,-0.06860459359941562
+wa,"Employment, sex",Moderate,"wa|Employment, sex|clean|1|boosted|0|0.2",0.2,2,False,renew,True,-0.013087632961297335
+wa,"Income, race",High,"wa|Income, race|clean|0|logistic|1|0.0",0.0,1,False,renew with review,False,-0.03977369563862662
+wa,"Income, race",High,"wa|Income, race|clean|0|logistic|1|0.0",0.0,2,True,end,False,0.01042492922142807
+wa,"Income, race",High,"wa|Income, race|clean|0|logistic|1|0.2",0.2,1,False,renew with review,True,-0.011996876489577313
+wa,"Income, race",High,"wa|Income, race|clean|0|logistic|0|0.0",0.0,1,False,renew with review,False,-0.03977369563862662
+wa,"Income, race",High,"wa|Income, race|clean|0|logistic|0|0.0",0.0,2,True,end,False,0.01042492922142807
+wa,"Income, race",High,"wa|Income, race|clean|0|logistic|0|0.2",0.2,1,False,renew with review,True,-0.011996876489577313
+wa,"Income, race",High,"wa|Income, race|clean|0|tree|1|0.0",0.0,1,False,renew with review,False,-0.06160652819136131
+wa,"Income, race",High,"wa|Income, race|clean|0|tree|1|0.0",0.0,2,False,renew with review,False,-0.0064542627124684615
+wa,"Income, race",High,"wa|Income, race|clean|0|tree|1|0.2",0.2,1,False,renew with review,True,-0.03422437345713697
+wa,"Income, race",High,"wa|Income, race|clean|0|tree|1|0.2",0.2,2,True,end,True,0.059191251510726295
+wa,"Income, race",High,"wa|Income, race|clean|0|tree|0|0.0",0.0,1,False,renew with review,False,-0.06160652819136131
+wa,"Income, race",High,"wa|Income, race|clean|0|tree|0|0.0",0.0,2,False,renew with review,False,-0.0064542627124684615
+wa,"Income, race",High,"wa|Income, race|clean|0|tree|0|0.2",0.2,1,False,renew with review,True,-0.03422437345713697
+wa,"Income, race",High,"wa|Income, race|clean|0|tree|0|0.2",0.2,2,True,end,True,0.059191251510726295
+wa,"Income, race",High,"wa|Income, race|clean|0|boosted|1|0.0",0.0,1,False,renew with review,False,-0.040184869298096615
+wa,"Income, race",High,"wa|Income, race|clean|0|boosted|1|0.0",0.0,2,False,renew with review,False,-0.003654812867066648
+wa,"Income, race",High,"wa|Income, race|clean|0|boosted|1|0.2",0.2,1,True,end,True,0.0029233112310738663
+wa,"Income, race",High,"wa|Income, race|clean|0|boosted|0|0.0",0.0,1,False,renew with review,False,-0.040184869298096615
+wa,"Income, race",High,"wa|Income, race|clean|0|boosted|0|0.0",0.0,2,False,end,False,-0.003654812867066648
+wa,"Income, race",High,"wa|Income, race|clean|0|boosted|0|0.2",0.2,1,True,renew with review,True,0.0029233112310738663
+wa,"Income, race",High,"wa|Income, race|clean|1|tree|1|0.0",0.0,1,False,renew with review,False,-0.035998690140790435
+wa,"Income, race",High,"wa|Income, race|clean|1|tree|1|0.0",0.0,2,False,renew,False,-0.038565063969877966
+wa,"Income, race",High,"wa|Income, race|clean|1|tree|1|0.2",0.2,1,False,end,True,-0.01541045484667275
+wa,"Income, race",High,"wa|Income, race|clean|1|tree|0|0.0",0.0,1,False,renew with review,False,-0.035998690140790435
+wa,"Income, race",High,"wa|Income, race|clean|1|tree|0|0.0",0.0,2,False,renew with review,False,-0.038565063969877966
+wa,"Income, race",High,"wa|Income, race|clean|1|tree|0|0.2",0.2,1,False,end,True,-0.01541045484667275
+wa,"Income, race",High,"wa|Income, race|clean|1|boosted|1|0.0",0.0,1,False,renew with review,False,-0.024173687574002095
+wa,"Income, race",High,"wa|Income, race|clean|1|boosted|1|0.0",0.0,2,True,end,False,0.012989638350688726
+wa,"Income, race",High,"wa|Income, race|clean|1|boosted|1|0.2",0.2,1,False,renew with review,True,-0.01623899892653552
+wa,"Income, race",High,"wa|Income, race|clean|1|boosted|0|0.0",0.0,1,False,renew with review,False,-0.030454319400676194
+wa,"Income, race",High,"wa|Income, race|clean|1|boosted|0|0.0",0.0,2,True,end,False,0.0081281702507085
+wa,"Income, race",High,"wa|Income, race|clean|1|boosted|0|0.2",0.2,1,False,end,True,-0.02545781129501673
+wa,"Income, sex",High,"wa|Income, sex|clean|0|logistic|1|0.0",0.0,1,False,renew,False,-0.04828232317961681
+wa,"Income, sex",High,"wa|Income, sex|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.06342278171921853
+wa,"Income, sex",High,"wa|Income, sex|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.04828232317961681
+wa,"Income, sex",High,"wa|Income, sex|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.06342278171921853
+wa,"Income, sex",High,"wa|Income, sex|clean|0|tree|1|0.0",0.0,1,False,renew,False,-0.06477124183006538
+wa,"Income, sex",High,"wa|Income, sex|clean|0|tree|1|0.0",0.0,2,False,renew,False,-0.062449662438371106
+wa,"Income, sex",High,"wa|Income, sex|clean|0|tree|1|0.2",0.2,1,False,renew,True,-0.022040200060449988
+wa,"Income, sex",High,"wa|Income, sex|clean|0|tree|0|0.0",0.0,1,False,renew,False,-0.06477124183006538
+wa,"Income, sex",High,"wa|Income, sex|clean|0|tree|0|0.0",0.0,2,False,renew,False,-0.062449662438371106
+wa,"Income, sex",High,"wa|Income, sex|clean|0|tree|0|0.2",0.2,1,False,renew,True,-0.022040200060449988
+wa,"Income, sex",High,"wa|Income, sex|clean|0|boosted|1|0.0",0.0,1,False,renew,False,-0.047941079842147793
+wa,"Income, sex",High,"wa|Income, sex|clean|0|boosted|1|0.0",0.0,2,False,renew,False,-0.06163242966993526
+wa,"Income, sex",High,"wa|Income, sex|clean|0|boosted|0|0.0",0.0,1,False,renew,False,-0.047941079842147793
+wa,"Income, sex",High,"wa|Income, sex|clean|0|boosted|0|0.0",0.0,2,False,renew,False,-0.06163242966993526
+wa,"Income, sex",High,"wa|Income, sex|clean|1|logistic|1|0.0",0.0,1,False,renew,False,-0.05106270992528689
+wa,"Income, sex",High,"wa|Income, sex|clean|1|logistic|1|0.0",0.0,2,False,renew,False,-0.05974047182827019
+wa,"Income, sex",High,"wa|Income, sex|clean|1|logistic|0|0.0",0.0,1,False,renew,False,-0.05106270992528689
+wa,"Income, sex",High,"wa|Income, sex|clean|1|logistic|0|0.0",0.0,2,False,renew,False,-0.05974047182827019
+wa,"Income, sex",High,"wa|Income, sex|clean|1|tree|1|0.0",0.0,1,False,renew,False,-0.03835331609481957
+wa,"Income, sex",High,"wa|Income, sex|clean|1|tree|1|0.0",0.0,2,False,renew,False,-0.05359037721201171
+wa,"Income, sex",High,"wa|Income, sex|clean|1|tree|1|0.2",0.2,1,False,renew,True,-0.023930144768908257
+wa,"Income, sex",High,"wa|Income, sex|clean|1|tree|0|0.0",0.0,1,False,renew,False,-0.03835331609481957
+wa,"Income, sex",High,"wa|Income, sex|clean|1|tree|0|0.0",0.0,2,False,renew,False,-0.05359037721201171
+wa,"Income, sex",High,"wa|Income, sex|clean|1|tree|0|0.2",0.2,1,False,renew,True,-0.023930144768908257
+wa,"Income, sex",High,"wa|Income, sex|clean|1|boosted|1|0.0",0.0,1,False,renew,False,-0.05295401839032479
+wa,"Income, sex",High,"wa|Income, sex|clean|1|boosted|1|0.0",0.0,2,False,renew,False,-0.06096374687632666
+wa,"Income, sex",High,"wa|Income, sex|clean|1|boosted|0|0.0",0.0,1,False,renew,False,-0.05295401839032479
+wa,"Income, sex",High,"wa|Income, sex|clean|1|boosted|0|0.0",0.0,2,False,renew,False,-0.06096374687632666
+wa,"Loans, race",High,"wa|Loans, race|clean|0|boosted|1|0.0",0.0,1,False,end,False,-0.01349385479965276
+wa,"Loans, race",High,"wa|Loans, race|clean|1|logistic|1|0.0",0.0,1,False,renew with review,False,-0.04964925907311801
+wa,"Loans, race",High,"wa|Loans, race|clean|1|logistic|1|0.0",0.0,2,False,renew with review,False,-0.029259343557233086
+wa,"Loans, race",High,"wa|Loans, race|clean|1|logistic|1|0.2",0.2,1,False,renew with review,True,-0.020742627395106294
+wa,"Loans, race",High,"wa|Loans, race|clean|1|logistic|0|0.0",0.0,1,False,renew with review,False,-0.04964925907311801
+wa,"Loans, race",High,"wa|Loans, race|clean|1|logistic|0|0.0",0.0,2,False,renew with review,False,-0.029259343557233086
+wa,"Loans, race",High,"wa|Loans, race|clean|1|logistic|0|0.2",0.2,1,False,end,True,-0.020742627395106294
+wa,"Loans, race",High,"wa|Loans, race|clean|1|tree|1|0.0",0.0,1,False,renew with review,False,-0.031918951124506545
+wa,"Loans, race",High,"wa|Loans, race|clean|1|tree|1|0.0",0.0,2,False,renew with review,False,-0.007357785353431623
+wa,"Loans, race",High,"wa|Loans, race|clean|1|tree|0|0.0",0.0,1,False,renew with review,False,-0.031918951124506545
+wa,"Loans, race",High,"wa|Loans, race|clean|1|tree|0|0.0",0.0,2,False,renew with review,False,-0.007357785353431623
+wa,"Loans, race",High,"wa|Loans, race|clean|1|boosted|1|0.0",0.0,1,False,renew with review,False,-0.04410753719864152
+wa,"Loans, race",High,"wa|Loans, race|clean|1|boosted|1|0.0",0.0,2,False,renew with review,False,-0.024014868361605157
+wa,"Loans, race",High,"wa|Loans, race|clean|1|boosted|1|0.2",0.2,1,False,renew with review,True,-0.021419514690478147
+wa,"Loans, race",High,"wa|Loans, race|clean|1|boosted|0|0.0",0.0,1,False,renew with review,False,-0.041424243060311394
+wa,"Loans, race",High,"wa|Loans, race|clean|1|boosted|0|0.0",0.0,2,False,renew with review,False,-0.02051751755863146
+wa,"Loans, race",High,"wa|Loans, race|clean|1|boosted|0|0.2",0.2,1,False,end,True,-0.0056476287496656785
+wa,"Loans, sex",High,"wa|Loans, sex|clean|0|logistic|1|0.0",0.0,1,False,renew with review,False,-0.02784546212613198
+wa,"Loans, sex",High,"wa|Loans, sex|clean|0|logistic|1|0.0",0.0,2,False,renew,False,-0.028893730425783748
+wa,"Loans, sex",High,"wa|Loans, sex|clean|0|logistic|1|0.2",0.2,1,False,renew,True,-0.03959484774245825
+wa,"Loans, sex",High,"wa|Loans, sex|clean|0|logistic|1|0.2",0.2,2,False,renew,True,-0.04285272584594674
+wa,"Loans, sex",High,"wa|Loans, sex|clean|0|logistic|0|0.0",0.0,1,False,renew,False,-0.02784546212613198
+wa,"Loans, sex",High,"wa|Loans, sex|clean|0|logistic|0|0.0",0.0,2,False,renew,False,-0.028893730425783748
+wa,"Loans, sex",High,"wa|Loans, sex|clean|0|logistic|0|0.2",0.2,1,False,renew with review,True,-0.03959484774245825
+wa,"Loans, sex",High,"wa|Loans, sex|clean|0|logistic|0|0.2",0.2,2,False,renew with review,True,-0.04285272584594674
+wa,"Loans, sex",High,"wa|Loans, sex|clean|1|logistic|1|0.0",0.0,1,False,renew with review,False,-0.01974523199002265
+wa,"Loans, sex",High,"wa|Loans, sex|clean|1|logistic|1|0.0",0.0,2,False,renew,False,-0.03265967666958641
+wa,"Loans, sex",High,"wa|Loans, sex|clean|1|logistic|1|0.2",0.2,1,False,renew with review,True,-0.024831701979849685
+wa,"Loans, sex",High,"wa|Loans, sex|clean|1|logistic|1|0.2",0.2,2,False,renew,True,-0.029886458660715876
+wa,"Loans, sex",High,"wa|Loans, sex|clean|1|logistic|0|0.0",0.0,1,False,renew with review,False,-0.004566786430491854
+wa,"Loans, sex",High,"wa|Loans, sex|clean|1|logistic|0|0.0",0.0,2,False,renew,False,-0.04246758607104212
+wa,"Loans, sex",High,"wa|Loans, sex|clean|1|logistic|0|0.2",0.2,1,False,renew with review,True,-0.008127315423370807
+wa,"Loans, sex",High,"wa|Loans, sex|clean|1|logistic|0|0.2",0.2,2,False,renew,True,-0.019436666402881386
