@@ -1,0 +1,15 @@
+{
+ "Tuned point check, all months": {
+  "0.15": 0.0,
+  "0.10": 0.0025,
+  "0.05": 0.0075,
+  "0.03": 0.0075
+ },
+ "Tuned point check, last 6": {
+  "0.15": 0.0,
+  "0.10": 0.0325,
+  "0.05": 0.01,
+  "0.03": 0.01
+ },
+ "rival": "Tuned point check, last 6"
+}
