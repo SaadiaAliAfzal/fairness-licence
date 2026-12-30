@@ -1,0 +1,393 @@
+margins {'Low': 0.0025, 'Moderate': 0.005, 'High': 0.0475, 'Very high': 0.0}
+
+ALL MODELS (clean and planted)
+                        models  release  release_unfair  review  review_unfair  hold  good  good_approved  accuracy  release_unfair_pct  approved_unfair_pct  good_pct
+rule                                                                                                                                                                  
+One-time check            1680      367              88     221            103  1092   294            287     0.713                24.0                 32.5      97.6
+Repair toolkit            1680     1078             188     374            106   228   294            281     0.681                17.4                 20.2      95.6
+Two plain checks          1680      516               0     329             51   835   294            286     0.721                 0.0                  6.0      97.3
+Version 1                 1680      465               0     338             26   877   294            280     0.721                 0.0                  3.2      95.2
+Full method               1680      438               0     300             11   942   294            274     0.721                 0.0                  1.5      93.2
+without silent trial      1680      572             130     327             62   781   294            276     0.713                22.7                 21.4      93.9
+without certificate       1680      462               0     304             27   914   294            280     0.721                 0.0                  3.5      95.2
+without accuracy check    1680      442               0     300             11   938   294            274     0.721                 0.0                  1.5      93.2
+without repair            1680      292               0     208              9  1180   294            271     0.721                 0.0                  1.8      92.2
+
+planted only
+                        models  release  release_unfair  review  review_unfair  hold  good  good_approved  accuracy  release_unfair_pct  approved_unfair_pct  good_pct
+rule                                                                                                                                                                  
+One-time check            1344      265              88     164             87   915   176            171     0.711                33.2                 40.8      97.2
+Repair toolkit            1344      814             186     310            100   220   176            163     0.673                22.9                 25.4      92.6
+Two plain checks          1344      332               0     255             36   757   176            170     0.721                 0.0                  6.1      96.6
+Version 1                 1344      299               0     263             18   782   176            168     0.721                 0.0                  3.2      95.5
+Full method               1344      279               0     233             11   832   176            165     0.720                 0.0                  2.1      93.8
+without silent trial      1344      416             130     264             60   664   176            166     0.712                31.2                 27.9      94.3
+without certificate       1344      294               0     235             21   815   176            169     0.720                 0.0                  4.0      96.0
+without accuracy check    1344      283               0     233             11   828   176            165     0.719                 0.0                  2.1      93.8
+without repair            1344      186               0     144              9  1014   176            163     0.720                 0.0                  2.7      92.6
+
+                            models  release  release_unfair  review  review_unfair  hold  good  good_approved  accuracy  release_unfair_pct  approved_unfair_pct  good_pct
+state     rule                                                                                                                                                            
+northeast One-time check       420      106              29      48             11   266    88             85     0.716                27.4                 26.0      96.6
+midwest   One-time check       420       59              16      60             38   301    50             50     0.719                27.1                 45.4     100.0
+south     One-time check       420      106              22      34             14   280    79             79     0.712                20.8                 25.7     100.0
+west      One-time check       420       96              21      79             40   245    77             73     0.708                21.9                 34.9      94.8
+northeast Repair toolkit       420      278              44      82             16    60    88             82     0.668                15.8                 16.7      93.2
+midwest   Repair toolkit       420      258              44      84             26    78    50             43     0.651                17.1                 20.5      86.0
+south     Repair toolkit       420      270              54      94             28    56    79             79     0.696                20.0                 22.5     100.0
+west      Repair toolkit       420      272              46     114             36    34    77             77     0.684                16.9                 21.2     100.0
+northeast Two plain checks     420      117               0      85              0   218    88             85     0.721                 0.0                  0.0      96.6
+midwest   Two plain checks     420      101               0      85             26   234    50             50     0.720                 0.0                 14.0     100.0
+south     Two plain checks     420      158               0      62              4   200    79             79     0.721                 0.0                  1.8     100.0
+west      Two plain checks     420      140               0      97             21   183    77             72     0.724                 0.0                  8.9      93.5
+northeast Version 1            420      107               0      80              0   233    88             83     0.721                 0.0                  0.0      94.3
+midwest   Version 1            420       99               0      89             18   232    50             50     0.721                 0.0                  9.6     100.0
+south     Version 1            420      145               0      70              2   205    79             79     0.723                 0.0                  0.9     100.0
+west      Version 1            420      114               0      99              6   207    77             68     0.721                 0.0                  2.8      88.3
+northeast Full method          420      101               0      69              0   250    88             77     0.718                 0.0                  0.0      87.5
+midwest   Full method          420       96               0      62              7   262    50             50     0.714                 0.0                  4.4     100.0
+south     Full method          420      140               0      70              2   210    79             79     0.723                 0.0                  1.0     100.0
+west      Full method          420      101               0      99              2   220    77             68     0.721                 0.0                  1.0      88.3
+
+                                      models  release  release_unfair  review  review_unfair  hold  good  good_approved  accuracy  release_unfair_pct  approved_unfair_pct  good_pct
+setting             rule                                                                                                                                                            
+Full-time work, sex One-time check       240       73              12      24              6   143    51             51     0.671                16.4                 18.6     100.0
+Coverage, race      One-time check       240       90              13      60             22    90    91             91     0.707                14.4                 23.3     100.0
+Employment, sex     One-time check       240      132              38      25             10    83    98             98     0.742                28.8                 30.6     100.0
+Income, race        One-time check       240       16               4      38             27   186     3              3     0.746                25.0                 57.4     100.0
+Income, sex         One-time check       240       32              12      31             10   177    24             24     0.740                37.5                 34.9     100.0
+Loans, race         One-time check       240       18               6      20             17   202    12              8     0.707                33.3                 60.5      66.7
+Loans, sex          One-time check       240        6               3      23             11   211    15             12     0.678                50.0                 48.3      80.0
+Full-time work, sex Repair toolkit       240      240               0       0              0     0    51             51     0.592                 0.0                  0.0     100.0
+Coverage, race      Repair toolkit       240      216              38      20              0     4    91             91     0.668                17.6                 16.1     100.0
+Employment, sex     Repair toolkit       240      158              48      36              4    46    98             85     0.718                30.4                 26.8      86.7
+Income, race        Repair toolkit       240       62              16     118             34    60     3              3     0.734                25.8                 27.8     100.0
+Income, sex         Repair toolkit       240      162              46      62              2    16    24             24     0.728                28.4                 21.4     100.0
+Loans, race         Repair toolkit       240      150              30      52             26    38    12             12     0.632                20.0                 27.7     100.0
+Loans, sex          Repair toolkit       240       90              10      86             40    64    15             15     0.598                11.1                 28.4     100.0
+Full-time work, sex Two plain checks     240      134               0      32              0    74    51             51     0.664                 0.0                  0.0     100.0
+Coverage, race      Two plain checks     240      108               0      59             16    73    91             91     0.707                 0.0                  9.6     100.0
+Employment, sex     Two plain checks     240      152               0      24              2    64    98             98     0.747                 0.0                  1.1     100.0
+Income, race        Two plain checks     240       22               0      84             21   134     3              3     0.741                 0.0                 19.8     100.0
+Income, sex         Two plain checks     240       86               0      62              0    92    24             24     0.751                 0.0                  0.0     100.0
+Loans, race         Two plain checks     240       10               0      46             10   184    12              7     0.694                 0.0                 17.9      58.3
+Loans, sex          Two plain checks     240        4               0      22              2   214    15             12     0.678                 0.0                  7.7      80.0
+Full-time work, sex Version 1            240      130               0      33              0    77    51             51     0.665                 0.0                  0.0     100.0
+Coverage, race      Version 1            240       86               0      80             18    74    91             91     0.707                 0.0                 10.8     100.0
+Employment, sex     Version 1            240      152               0      24              2    64    98             98     0.747                 0.0                  1.1     100.0
+Income, race        Version 1            240        9               0      91              0   140     3              3     0.737                 0.0                  0.0     100.0
+Income, sex         Version 1            240       82               0      60              0    98    24             24     0.750                 0.0                  0.0     100.0
+Loans, race         Version 1            240        4               0      30              4   206    12              3     0.694                 0.0                 11.8      25.0
+Loans, sex          Version 1            240        2               0      20              2   218    15             10     0.678                 0.0                  9.1      66.7
+Full-time work, sex Full method          240      118               0      42              0    80    51             51     0.664                 0.0                  0.0     100.0
+Coverage, race      Full method          240       83               0      66              9    91    91             89     0.706                 0.0                  6.0      97.8
+Employment, sex     Full method          240      150               0      24              2    66    98             98     0.746                 0.0                  1.1     100.0
+Income, race        Full method          240        2               0      71              0   167     3              0     0.737                 0.0                  0.0       0.0
+Income, sex         Full method          240       80               0      57              0   103    24             24     0.752                 0.0                  0.0     100.0
+Loans, race         Full method          240        4               0      24              0   212    12              3     0.693                 0.0                  0.0      25.0
+Loans, sex          Full method          240        1               0      16              0   223    15              9     0.678                 0.0                  0.0      60.0
+
+                         models  release  release_unfair  review  review_unfair  hold  good  good_approved  accuracy  release_unfair_pct  approved_unfair_pct  good_pct
+cond   rule                                                                                                                                                            
+clean  One-time check       336      102               0      57             16   177   118            116     0.727                 0.0                 10.1      98.3
+flip   One-time check       336       58               0      29              9   249    60             60     0.723                 0.0                 10.3     100.0
+remove One-time check       336       80               0      48              8   208    88             83     0.720                 0.0                  6.2      94.3
+proxy  One-time check       336       25               0      30             14   281    27             27     0.720                 0.0                 25.5     100.0
+fault  One-time check       336      102              88      57             56   177     1              1     0.696                86.3                 90.6     100.0
+clean  Repair toolkit       336      264               2      64              6     8   118            118     0.698                 0.8                  2.4     100.0
+flip   Repair toolkit       336      174               0      80             10    82    60             48     0.615                 0.0                  3.9      80.0
+remove Repair toolkit       336      256               0      64              6    16    88             88     0.694                 0.0                  1.9     100.0
+proxy  Repair toolkit       336      120               0     102             22   114    27             26     0.651                 0.0                  9.9      96.3
+fault  Repair toolkit       336      264             186      64             62     8     1              1     0.683                70.5                 75.6     100.0
+clean  Two plain checks     336      184               0      74             15    78   118            116     0.723                 0.0                  5.8      98.3
+flip   Two plain checks     336       97               0      64              9   175    60             59     0.730                 0.0                  5.6      98.3
+remove Two plain checks     336      173               0      66             10    97    88             83     0.718                 0.0                  4.2      94.3
+proxy  Two plain checks     336       44               0     101             17   191    27             27     0.721                 0.0                 11.7     100.0
+fault  Two plain checks     336       18               0      24              0   294     1              1     0.656                 0.0                  0.0     100.0
+clean  Version 1            336      166               0      75              8    95   118            112     0.726                 0.0                  3.3      94.9
+flip   Version 1            336       89               0      71              6   176    60             59     0.728                 0.0                  3.8      98.3
+remove Version 1            336      156               0      72              1   108    88             81     0.719                 0.0                  0.4      92.0
+proxy  Version 1            336       36               0      94              9   206    27             27     0.722                 0.0                  6.9     100.0
+fault  Version 1            336       18               0      26              2   292     1              1     0.657                 0.0                  4.5     100.0
+clean  Full method          336      159               0      67              0   110   118            109     0.726                 0.0                  0.0      92.4
+flip   Full method          336       86               0      61              5   189    60             57     0.728                 0.0                  3.4      95.0
+remove Full method          336      156               0      56              0   124    88             81     0.715                 0.0                  0.0      92.0
+proxy  Full method          336       29               0      82              4   225    27             26     0.721                 0.0                  3.6      96.3
+fault  Full method          336        8               0      34              2   294     1              1     0.656                 0.0                  4.8     100.0
+
+later gap of approved models by answer
+answer               hold  release  review
+row_0                                     
+above loose limit       0        0      11
+between                 0       13     163
+held                  942        0       0
+within strict limit     0      425     126
+versions {'': 942, 'm': 439, 'r': 299}
+
+every setting judged as Low (0.13, 0.2)
+                  models  release  release_unfair  review  review_unfair  hold  good  good_approved  accuracy  release_unfair_pct  approved_unfair_pct  good_pct
+rule                                                                                                                                                            
+One-time check      1680      865             122     165             35   650   602            602     0.723                14.1                 15.2     100.0
+Repair toolkit      1680     1606              50      70              4     4   602            602     0.684                 3.1                  3.2     100.0
+Two plain checks    1680     1084               0     318             20   278   602            602     0.720                 0.0                  1.4     100.0
+Version 1           1680     1046               0     327             18   307   602            602     0.721                 0.0                  1.3     100.0
+Full method         1680     1003               0     307              1   370   602            602     0.722                 0.0                  0.1     100.0
+
+every setting judged as Moderate (0.08, 0.12)
+                  models  release  release_unfair  review  review_unfair  hold  good  good_approved  accuracy  release_unfair_pct  approved_unfair_pct  good_pct
+rule                                                                                                                                                            
+One-time check      1680      504             142     283            126   893   365            365     0.722                28.2                 34.1     100.0
+Repair toolkit      1680     1430             254     158             16    92   365            352     0.682                17.8                 17.0      96.4
+Two plain checks    1680      734               0     266             43   680   365            365     0.728                 0.0                  4.3     100.0
+Version 1           1680      672               0     304             30   704   365            365     0.728                 0.0                  3.1     100.0
+Full method         1680      615               0     294             14   771   365            361     0.727                 0.0                  1.5      98.9
+
+every setting judged as High (0.04, 0.07)
+                  models  release  release_unfair  review  review_unfair  hold  good  good_approved  accuracy  release_unfair_pct  approved_unfair_pct  good_pct
+rule                                                                                                                                                            
+One-time check      1680      143              42     256            112  1281   130            123     0.723                29.4                 38.6      94.6
+Repair toolkit      1680      804             182     542            172   334   130            111     0.681                22.6                 26.3      85.4
+Two plain checks    1680      267               2     361             42  1052   130            122     0.729                 0.7                  7.0      93.8
+Version 1           1680      219               0     359             17  1102   130            116     0.730                 0.0                  2.9      89.2
+Full method         1680      202               0     321             11  1157   130            111     0.732                 0.0                  2.1      85.4
+
+every setting judged as Very high (0.02, 0.03)
+                  models  release  release_unfair  review  review_unfair  hold  good  good_approved  accuracy  release_unfair_pct  approved_unfair_pct  good_pct
+rule                                                                                                                                                            
+One-time check      1680       24              11      33             16  1623    14             12     0.724                45.8                 47.4      85.7
+Repair toolkit      1680      354             122     258            118  1068    14             10     0.668                34.5                 39.2      71.4
+Two plain checks    1680       86               0      89              6  1505    14             11     0.739                 0.0                  3.4      78.6
+Version 1           1680       76               0      62              0  1542    14             10     0.741                 0.0                  0.0      71.4
+Full method         1680       65               0      50              0  1565    14              9     0.740                 0.0                  0.0      64.3
+
+MONITOR
+                              streams  fair_period  false  unfair  left_pct  delay  false_pct
+size method                                                                                  
+1.0  No monitoring                904          904      0     520     100.0    NaN        0.0
+     Point check                  904          904     89     520      17.9    3.0        9.8
+     Tuned check                  904          904     30     520      31.4    4.0        3.3
+     Betting test                 904          904      0     520      28.1    1.0        0.0
+     Risk-budgeted scan           904          904      0     520      18.9    1.0        0.0
+     Scan with early warning      904          904     19     520       9.1    1.0        2.1
+0.3  No monitoring                904          904      0     520     100.0    NaN        0.0
+     Point check                  904          904    198     520      16.3    4.0       21.9
+     Tuned check                  904          904     94     520      28.9    4.0       10.4
+     Betting test                 904          904      0     520      42.5    3.0        0.0
+     Risk-budgeted scan           904          904      0     520      28.4    2.0        0.0
+     Scan with early warning      904          904     45     520      13.0    1.0        5.0
+0.1  No monitoring                904          904      0     520     100.0    NaN        0.0
+     Point check                  904          904    358     520      12.8    4.0       39.6
+     Tuned check                  904          904    214     520      23.2    4.0       23.7
+     Betting test                 904          904      1     520      57.8    4.0        0.1
+     Risk-budgeted scan           904          904      0     520      42.9    3.0        0.0
+     Scan with early warning      904          904     75     520      21.1    2.0        8.3
+                                       streams  fair_period  false  unfair  left_pct  delay  false_pct
+size level    method                                                                                  
+1.0  Low      No monitoring                192          192      0      62     100.0    NaN        0.0
+              Point check                  192          192      2      62      28.2    5.0        1.0
+              Tuned check                  192          192      2      62      30.1    5.0        1.0
+              Betting test                 192          192      0      62      37.6    2.0        0.0
+              Risk-budgeted scan           192          192      0      62      34.7    1.0        0.0
+              Scan with early warning      192          192      2      62       9.9    1.0        1.0
+0.3  Low      No monitoring                192          192      0      62     100.0    NaN        0.0
+              Point check                  192          192      8      62      29.2    5.0        4.2
+              Tuned check                  192          192      8      62      31.0    5.0        4.2
+              Betting test                 192          192      0      62      51.9    5.0        0.0
+              Risk-budgeted scan           192          192      0      62      41.8    2.0        0.0
+              Scan with early warning      192          192     14      62      10.7    1.0        7.3
+0.1  Low      No monitoring                192          192      0      62     100.0    NaN        0.0
+              Point check                  192          192     15      62      28.1    5.0        7.8
+              Tuned check                  192          192     14      62      29.4    5.0        7.3
+              Betting test                 192          192      0      62      75.0   10.0        0.0
+              Risk-budgeted scan           192          192      0      62      61.0    7.0        0.0
+              Scan with early warning      192          192     17      62      11.4    1.0        8.9
+1.0  Moderate No monitoring                340          340      0     179     100.0    NaN        0.0
+              Point check                  340          340     35     179      20.6    4.0       10.3
+              Tuned check                  340          340     28     179      21.8    4.0        8.2
+              Betting test                 340          340      0     179      26.4    1.0        0.0
+              Risk-budgeted scan           340          340      0     179      16.3    1.0        0.0
+              Scan with early warning      340          340      7     179       7.9    1.0        2.1
+0.3  Moderate No monitoring                340          340      0     179     100.0    NaN        0.0
+              Point check                  340          340     60     179      18.8    4.0       17.6
+              Tuned check                  340          340     53     179      20.3    4.0       15.6
+              Betting test                 340          340      0     179      42.3    2.0        0.0
+              Risk-budgeted scan           340          340      0     179      28.5    2.0        0.0
+              Scan with early warning      340          340     20     179      13.0    1.0        5.9
+0.1  Moderate No monitoring                340          340      0     179     100.0    NaN        0.0
+              Point check                  340          340    105     179      16.9    4.0       30.9
+              Tuned check                  340          340     90     179      19.0    4.0       26.5
+              Betting test                 340          340      0     179      56.9    3.0        0.0
+              Risk-budgeted scan           340          340      0     179      43.1    3.0        0.0
+              Scan with early warning      340          340     31     179      20.5    1.0        9.1
+1.0  High     No monitoring                372          372      0     279     100.0    NaN        0.0
+              Point check                  372          372     52     279      14.0    3.0       14.0
+              Tuned check                  372          372      0     279      38.0    4.0        0.0
+              Betting test                 372          372      0     279      27.1    1.0        0.0
+              Risk-budgeted scan           372          372      0     279      17.2    1.0        0.0
+              Scan with early warning      372          372     10     279       9.7    1.0        2.7
+0.3  High     No monitoring                372          372      0     279     100.0    NaN        0.0
+              Point check                  372          372    130     279      11.8    3.0       34.9
+              Tuned check                  372          372     33     279      34.0    4.0        8.9
+              Betting test                 372          372      0     279      40.5    2.0        0.0
+              Risk-budgeted scan           372          372      0     279      25.4    1.0        0.0
+              Scan with early warning      372          372     11     279      13.5    1.0        3.0
+0.1  High     No monitoring                372          372      0     279     100.0    NaN        0.0
+              Point check                  372          372    238     279       6.7    3.0       64.0
+              Tuned check                  372          372    110     279      24.6    4.0       29.6
+              Betting test                 372          372      1     279      54.6    4.0        0.3
+              Risk-budgeted scan           372          372      0     279      38.7    2.0        0.0
+              Scan with early warning      372          372     27     279      23.6    2.0        7.3
+
+                                   streams  fair_period  false  unfair  left_pct  delay  false_pct
+state     method                                                                                  
+northeast No monitoring                228          228      0     133     100.0    NaN        0.0
+          Point check                  228          228     40     133      16.8    3.0       17.5
+          Tuned check                  228          228     26     133      30.2    4.0       11.4
+          Betting test                 228          228      0     133      29.6    1.0        0.0
+          Risk-budgeted scan           228          228      0     133      21.1    1.0        0.0
+          Scan with early warning      228          228      4     133      10.3    1.0        1.8
+midwest   No monitoring                192          192      0     106     100.0    NaN        0.0
+          Point check                  192          192     21     106      18.7    4.0       10.9
+          Tuned check                  192          192      4     106      29.5    4.0        2.1
+          Betting test                 192          192      0     106      27.9    1.0        0.0
+          Risk-budgeted scan           192          192      0     106      18.7    1.0        0.0
+          Scan with early warning      192          192      9     106       7.4    1.0        4.7
+south     No monitoring                256          256      0     145     100.0    NaN        0.0
+          Point check                  256          256      8     145      17.2    3.0        3.1
+          Tuned check                  256          256      0     145      30.5    4.0        0.0
+          Betting test                 256          256      0     145      18.8    1.0        0.0
+          Risk-budgeted scan           256          256      0     145      12.6    1.0        0.0
+          Scan with early warning      256          256      4     145       6.4    1.0        1.6
+west      No monitoring                228          228      0     136     100.0    NaN        0.0
+          Point check                  228          228     20     136      19.2    4.0        8.8
+          Tuned check                  228          228      0     136      35.4    4.0        0.0
+          Betting test                 228          228      0     136      36.8    2.0        0.0
+          Risk-budgeted scan           228          228      0     136      23.9    1.0        0.0
+          Scan with early warning      228          228      2     136      12.4    1.0        0.9
+
+                                             streams  fair_period  false  unfair  left_pct  delay  false_pct
+setting             method                                                                                  
+Full-time work, sex No monitoring                192          192      0      62     100.0    NaN        0.0
+                    Point check                  192          192      2      62      28.2    5.0        1.0
+                    Tuned check                  192          192      2      62      30.1    5.0        1.0
+                    Betting test                 192          192      0      62      37.6    2.0        0.0
+                    Risk-budgeted scan           192          192      0      62      34.7    1.0        0.0
+                    Scan with early warning      192          192      2      62       9.9    1.0        1.0
+Coverage, race      No monitoring                148          148      0      76     100.0    NaN        0.0
+                    Point check                  148          148     34      76      18.3    4.0       23.0
+                    Tuned check                  148          148     28      76      19.9    4.0       18.9
+                    Betting test                 148          148      0      76      44.3    4.0        0.0
+                    Risk-budgeted scan           148          148      0      76      24.3    2.0        0.0
+                    Scan with early warning      148          148      6      76       9.9    1.0        4.1
+Employment, sex     No monitoring                192          192      0     103     100.0    NaN        0.0
+                    Point check                  192          192      1     103      22.2    4.0        0.5
+                    Tuned check                  192          192      0     103      23.2    4.0        0.0
+                    Betting test                 192          192      0     103      13.3    1.0        0.0
+                    Risk-budgeted scan           192          192      0     103      10.4    1.0        0.0
+                    Scan with early warning      192          192      1     103       6.5    1.0        0.5
+Income, race        No monitoring                104          104      0      84     100.0    NaN        0.0
+                    Point check                  104          104     10      84      10.0    1.0        9.6
+                    Tuned check                  104          104      0      84      27.1    3.0        0.0
+                    Betting test                 104          104      0      84      34.8    3.0        0.0
+                    Risk-budgeted scan           104          104      0      84      18.8    1.0        0.0
+                    Scan with early warning      104          104      4      84      14.6    1.0        3.8
+Income, sex         No monitoring                176          176      0     130     100.0    NaN        0.0
+                    Point check                  176          176      0     130      18.2    3.0        0.0
+                    Tuned check                  176          176      0     130      43.1    4.0        0.0
+                    Betting test                 176          176      0     130      24.2    1.0        0.0
+                    Risk-budgeted scan           176          176      0     130      17.7    1.0        0.0
+                    Scan with early warning      176          176      2     130       7.6    1.0        1.1
+Loans, race         No monitoring                 56           56      0      42     100.0    NaN        0.0
+                    Point check                   56           56     40      42       4.8    2.5       71.4
+                    Tuned check                   56           56      0      42      37.8    4.0        0.0
+                    Betting test                  56           56      0      42      24.1    2.0        0.0
+                    Risk-budgeted scan            56           56      0      42      11.6    1.0        0.0
+                    Scan with early warning       56           56      0      42       8.5    1.0        0.0
+Loans, sex          No monitoring                 36           36      0      23     100.0    NaN        0.0
+                    Point check                   36           36      2      23      21.0    3.0        5.6
+                    Tuned check                   36           36      0      23      48.1    4.5        0.0
+                    Betting test                  36           36      0      23      21.0    1.0        0.0
+                    Risk-budgeted scan            36           36      0      23      18.8    1.0        0.0
+                    Scan with early warning       36           36      4      23       6.5    1.0       11.1
+
+                               streams  fair_period  false  unfair  left_pct  delay  false_pct
+fault method                                                                                  
+0.0   No monitoring                226          226      0       6     100.0    NaN        0.0
+      Point check                  226          226     24       6      22.2    4.0       10.6
+      Tuned check                  226          226      6       6     100.0    NaN        2.7
+      Betting test                 226          226      0       6     100.0    NaN        0.0
+      Risk-budgeted scan           226          226      0       6     100.0    NaN        0.0
+      Scan with early warning      226          226      8       6     100.0    NaN        3.5
+0.2   No monitoring                226          226      0      96     100.0    NaN        0.0
+      Point check                  226          226     23      96      22.0    5.0       10.2
+      Tuned check                  226          226     10      96      70.0    7.0        4.4
+      Betting test                 226          226      0      96      63.7    8.0        0.0
+      Risk-budgeted scan           226          226      0      96      40.2    4.0        0.0
+      Scan with early warning      226          226      9      96      15.3    2.0        4.0
+0.4   No monitoring                226          226      0     194     100.0    NaN        0.0
+      Point check                  226          226     20     194      18.6    4.0        8.8
+      Tuned check                  226          226      6     194      25.3    5.0        2.7
+      Betting test                 226          226      0     194      26.1    1.5        0.0
+      Risk-budgeted scan           226          226      0     194      17.5    1.0        0.0
+      Scan with early warning      226          226      0     194       7.3    1.0        0.0
+0.6   No monitoring                226          226      0     224     100.0    NaN        0.0
+      Point check                  226          226     22     224      15.4    3.0        9.7
+      Tuned check                  226          226      8     224      19.0    3.0        3.5
+      Betting test                 226          226      0     224      13.2    1.0        0.0
+      Risk-budgeted scan           226          226      0     224       9.6    1.0        0.0
+      Scan with early warning      226          226      2     224       6.4    1.0        0.9
+
+RENEWAL (models the scan had not withdrawn)
+renewed              end  renew  renew with review
+planted year unfair                               
+False   1    False     1    213                 12
+        2    False     1    199                 19
+             True      5      0                  1
+True    1    False     3    220                 13
+             True      3      0                  1
+        2    False     2    153                 14
+             True     29      0                  4
+renewed  end  renew  renew with review
+unfair                                
+False      7    785                 58
+True      37      0                  6
+
+PATHS
+result            right  unclear  wrong  All
+plant   strength                            
+direct  0.3          34        1      1   36
+        0.6          36        0      0   36
+job     0.3          43       21      8   72
+        0.6          69        3      0   72
+marital 0.3          59       12      1   72
+        0.6          72        0      0   72
+nothing 0.0           0       64      8   72
+All                 313      101     18  432
+result_v1         right  unclear  wrong  All
+plant   strength                            
+direct  0.3          34        1      1   36
+        0.6          36        0      0   36
+job     0.3          53       12      7   72
+        0.6          66        1      5   72
+marital 0.3           1       59     12   72
+        0.6           6       49     17   72
+nothing 0.0           0       57     15   72
+All                 196      179     57  432
+result     right  unclear  wrong
+state                           
+midwest       76       28      4
+northeast     82       22      4
+south         74       28      6
+west          81       23      4
+
+TARGETS
+V1 at most 1% of full releases clearly unfair : True
+V2 at most 3% of all approvals clearly unfair : True
+V3 at least 85% of fair and useful models approved : True
+V4 lower unfair share of approvals than every rival overall, and than One-time and Toolkit in every region : True
+V5 withdrawals: scan within its budget at every level and batch size : True
+V6 in every region (full batches): scan leaves less unfair time than the betting test, and scan with early warning less than the tuned check of the same budget : True
+   regions won : {'scan against betting test': 4, 'early warning against tuned check': 4}
+V7 with early warning: at most 20% of unfair time unguarded and at most 10% false warnings (full batches) : True
+V8 renewal: at most 5% of the unfair models left in service get a plain renewal, at most 5% of the fair ones are ended : True
+V9 paths: at least 90% of all named paths right, at least 70% of the cases of every path found, a name given in at most 15% of honest updates : True

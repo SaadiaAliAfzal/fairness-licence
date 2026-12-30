@@ -1,0 +1,23 @@
+Unfair approvals (%), range over 28 region-setting pairs
+  One-time check: 32.5 (26.4 to 39.7)
+  Repair toolkit: 20.2 (15.8 to 24.8)
+  Two plain checks: 6.0 (1.9 to 11.2)
+  Version 1: 3.2 (0.5 to 7.7)
+  Full method: 1.5 (0.0 to 3.7)
+  without silent trial: 21.4 (18.4 to 24.4)
+  without certificate: 3.5 (1.1 to 6.8)
+  without accuracy check: 1.5 (0.0 to 3.7)
+  without repair: 1.8 (0.0 to 5.4)
+  One-time check minus full: 25.3 to 37.9
+  Repair toolkit minus full: 14.0 to 23.8
+  Two plain checks minus full: 1.0 to 9.0
+Undetected unfair time (%), range over 26 pairs with an approved model
+  Betting test: 28.1 (22.6 to 35.0)
+  No monitoring: 100.0 (100.0 to 100.0)
+  Point check: 17.9 (14.9 to 20.7)
+  Risk-budgeted scan: 18.9 (15.3 to 23.3)
+  Scan with early warning: 9.1 (7.3 to 11.7)
+  Tuned check: 31.4 (27.1 to 35.8)
+  Tuned check minus scan with early warning: 17.4 to 27.1
+  Betting test minus scan: 6.3 to 12.7
+Critical values of the scan for 1%, 5%, 10%: [3.87, 3.4, 3.17]

@@ -1,0 +1,29 @@
+state,setting,records,held,trial,later
+northeast,"Full-time work, sex",368757,3044,5987,12646
+northeast,"Coverage, race",198528,864,1760,3148
+northeast,"Employment, sex",600000,10630,21502,43942
+northeast,"Income, race",373586,526,1208,2572
+northeast,"Income, sex",420201,7170,15274,34512
+northeast,"Loans, race",600000,606,1175,3246
+northeast,"Loans, sex",571371,2635,5358,10160
+midwest,"Full-time work, sex",600000,4633,9144,18323
+midwest,"Coverage, race",507119,1685,3205,5922
+midwest,"Employment, sex",600000,10825,22016,45072
+midwest,"Income, race",600000,459,896,2220
+midwest,"Income, sex",600000,6167,13254,31124
+midwest,"Loans, race",600000,396,882,2100
+midwest,"Loans, sex",600000,2585,5301,11350
+south,"Full-time work, sex",600000,4357,8463,17529
+south,"Coverage, race",598879,5825,11200,23556
+south,"Employment, sex",600000,12708,25228,51444
+south,"Income, race",600000,1773,3675,8855
+south,"Income, sex",600000,6104,12893,29943
+south,"Loans, race",600000,2782,6392,13866
+south,"Loans, sex",600000,5385,11478,23707
+west,"Full-time work, sex",600000,5107,9868,20471
+west,"Coverage, race",390523,772,1442,2965
+west,"Employment, sex",600000,11843,23392,48509
+west,"Income, race",590959,441,941,2268
+west,"Income, sex",600000,6964,15397,35171
+west,"Loans, race",600000,229,523,1408
+west,"Loans, sex",600000,2694,5344,12370
